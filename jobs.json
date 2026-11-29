@@ -528,17 +528,6 @@
     "url": "https://www.jbuh.co.kr/edu.do"
   },
   {
-    "company": "한국원자력의학원",
-    "title": "2027년도 상반기 전공의(레지던트1년차) 모집 공고",
-    "location": "전국",
-    "hireType": "정규직/계약직",
-    "recruitCount": "공고문 참조",
-    "education": "○ 모집과목(외과 2명, 이비인후과 1명, 병리과 1명, 가정의학과 1명, 방사선종양학과 1명) ○ 인턴 수료자 또는 해당연도 수료 예정자? ? 2027년 8월 말일까지 인턴 수료 예정자 ○ 의무사관후보생으로 지원하려는 자 또는 선발된 자의 경우 병역법상의 연령제한까지 수련과정을 모두 마칠 수 있어야 함",
-    "endDate": "2026-12-04",
-    "applyUrl": "https://www.kirams.re.kr/kirams/board/generalBoardView7.do?no=23131",
-    "url": "https://www.kirams.re.kr/kirams/board/generalBoardView7.do?no=23131"
-  },
-  {
     "company": "학교법인한국폴리텍",
     "title": "한국폴리텍대학 부산캠퍼스 2027년 대학운영직(조리원) 채용",
     "location": "부산",
@@ -605,15 +594,15 @@
     "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020111"
   },
   {
-    "company": "국립공원공단",
-    "title": "[태백산] 2027년 태백산 국립공원지킴이(녹색순찰대) 모집 공고",
+    "company": "한국도로공사",
+    "title": "한국도로공사 강원본부 관내지사(양양) 제설 기간제근로자(운전원) 추가 채용 공고",
     "location": "강원",
     "hireType": "정규직/계약직",
     "recruitCount": "공고문 참조",
-    "education": "- 학력·전공, 나이 제한 없음(만18세이상) - 공단 인사규정 제18조(결격사유)에 해당하지 않는 자 - 소득·자산 기준초과자는 참여 제한(세부사항 공고문 참조) - 직접일자리사업 반복 및 중복 참여자는 참여 제한(세부사항 공고문 참조)",
+    "education": "o 연령, 성별, 학력 제한 없음 o 우리공사 기간제근로자관리예규 제6조의1 제2항의 결격사유가 없는 자(공고문 참고) * 타공공기관에서 부정한 방법으로 채용된 사실이 적발되어 채용이 취소된 자는 응시 불가 o 1종 대형면허 취득 후 운전경력 1년 이상인 자 o 채용일(공고문 참조)로부터 근무 가능자",
     "endDate": "2026-12-07",
-    "applyUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098",
-    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020098"
+    "applyUrl": "https://www.ex.co.kr/",
+    "url": "https://www.ex.co.kr/"
   },
   {
     "company": "한국농업기술진흥원",
@@ -702,6 +691,17 @@
     "endDate": "2026-12-10",
     "applyUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020120",
     "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020120"
+  },
+  {
+    "company": "학교법인한국폴리텍",
+    "title": "한국폴리텍대학 남인천캠퍼스 업무직(대학운영직-전기원) 채용 공고",
+    "location": "인천",
+    "hireType": "정규직/계약직",
+    "recruitCount": "공고문 참조",
+    "education": "○ (필수) 「국가기술자격법」에 따른 전기 분야 관련 기능사 이상 자격 소지자 ○ (연령) 만60세 미만(정년 만60세) ○ (학력·성별) 제한없음 ○ 학교법인 한국폴리텍 인사규정 제19조의 결격사유에 해당하지 않는 자 ※ 단, 남자의 경우 병역을 필하거나 면제된 자 ○ 최종합격자 발표 이후 임용예정일부터 근무 가능한 자 ○ 해당 직무 수행이 가능한 자",
+    "endDate": "2026-12-10",
+    "applyUrl": "https://www.kopo.ac.kr/namincheon/board.do?menu=6989&mode=view&post=791625",
+    "url": "https://www.kopo.ac.kr/namincheon/board.do?menu=6989&mode=view&post=791625"
   },
   {
     "company": "경북대학교치과병원",
@@ -1274,6 +1274,17 @@
     "endDate": "2026-12-14",
     "applyUrl": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=191704",
     "url": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=191704"
+  },
+  {
+    "company": "한전KPS(주)",
+    "title": "한전KPS(주)부산경남전력지사 창원지점 단기노무원(설비안전 관리보조) 모집",
+    "location": "부산",
+    "hireType": "정규직/계약직",
+    "recruitCount": "공고문 참조",
+    "education": "자동차운전면허(2종이상)",
+    "endDate": "2026-12-15",
+    "applyUrl": "https://www.kps.co.kr",
+    "url": "https://www.kps.co.kr"
   },
   {
     "company": "자동차손해배상진흥원",
