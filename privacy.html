@@ -6,12 +6,12 @@
   <title>개인정보처리방침 & 면책조항 | ByteCheck</title>
   <meta name="description" content="ByteCheck 서비스의 개인정보처리방침, 쿠키 정책, 구글 애드센스 맞춤형 광고 고지 및 법적 면책조항 안내입니다.">
   <link rel="canonical" href="https://bytechecktool.com/privacy.html">
-  <link rel="stylesheet" href="style.css">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bytechecktool.com/privacy.html">
   <meta property="og:title" content="개인정보처리방침 & 면책조항 | ByteCheck">
   <meta property="og:description" content="ByteCheck 서비스의 개인정보보호 정책, 쿠키 관리 및 법적 면책조항">
+  <meta property="og:site_name" content="ByteCheck">
 
   <script type="application/ld+json">
   {
@@ -26,7 +26,7 @@
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://bytechecktool.com/#website",
-          "url": "https://bytechecktool.com",
+          "url": "https://bytechecktool.com/",
           "name": "ByteCheck"
         }
       },
@@ -35,26 +35,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "작성 중인 자기소개서 내용이 서버에 저장되거나 수집되나요?",
+            "name": "브라우저를 닫거나 컴퓨터를 재부팅해도 작성 중인 글이 안전한가요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "아닙니다. ByteCheck는 비회원 기반 서비스로, 입력된 자기소개서 텍스트나 인적 데이터는 외부 서버로 전송되지 않으며 오직 이용자 본인 기기의 브라우저 로컬 저장소(LocalStorage)에만 안전하게 보관됩니다."
+              "text": "네, 안전합니다. ByteCheck는 이용자가 타이핑하는 즉시 브라우저의 로컬 스토리지에 데이터를 안전하게 임시 보관하므로, 브라우저가 비정상적으로 종료되더라도 동일한 브라우저로 재접속 시 이전 작성 내용이 복구됩니다. 단, 브라우저의 '인터넷 사용 기록 삭제'를 실행하면 로컬 데이터가 소멸되므로 별도 백업을 권장합니다."
             }
           },
           {
             "@type": "Question",
-            "name": "구글 애드센스 맞춤형 광고 쿠키는 어떻게 비활성화할 수 있나요?",
+            "name": "제 브라우저에서 쿠키를 완전히 차단해도 계산기를 쓸 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "이용자는 구글 광고 설정(https://adssettings.google.com) 또는 Network Advertising Initiative 옵트아웃 페이지를 통해 제3자 맞춤형 광고 쿠키 사용을 언제든지 비활성화할 수 있습니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "제공되는 바이트 연산 결과와 공채 데이터에 법적 책임이 보증되나요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "본 사이트에서 제공하는 계산 결과, 자격증 가산점, 공채 D-Day 등은 참고용 정보이며 법적 효력을 갖지 않습니다. 실제 원서 접수 전 반드시 지원 기업의 공식 공고를 확인해야 합니다."
+              "text": "네, 가능합니다. 브라우저 설정에서 제3자 쿠키를 차단하더라도 글자수 계산, 연봉 실수령액 계산 등 ByteCheck의 모든 핵심 계산기 기능은 정상적으로 작동합니다."
             }
           }
         ]
@@ -132,12 +124,10 @@
     .policy-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: #1e293b; }
     .policy-table tr:last-child td { border-bottom: none; }
 
-    .accordion-item { border: 1.5px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #ffffff; overflow: hidden; }
-    .accordion-header { padding: 13px 16px; background: #f8fafc; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 800; font-size: 0.92rem; color: #0f172a; }
-    .accordion-body { padding: 15px 16px; display: none; border-top: 1.5px solid var(--border); font-size: 0.88rem; color: #334155; line-height: 1.75; }
-    .accordion-item.active .accordion-body { display: block; }
-    .accordion-arrow { font-size: 0.8rem; transition: transform 0.2s; }
-    .accordion-item.active .accordion-arrow { transform: rotate(180deg); }
+    .faq-static-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-static-item { border: 1.5px solid var(--border); border-radius: 8px; background: #ffffff; overflow: hidden; }
+    .faq-static-q { padding: 13px 16px; background: #f8fafc; font-weight: 800; font-size: 0.93rem; color: #0f172a; border-bottom: 1px solid var(--border); }
+    .faq-static-a { padding: 14px 16px; font-size: 0.89rem; color: #334155; line-height: 1.75; }
 
     footer { background: #ffffff; border-top: 2px solid var(--border); padding: 32px 20px; font-size: 0.84rem; color: var(--text-muted); line-height: 1.8; text-align: center; margin-top: 40px; }
     .footer-nav { display: flex; justify-content: center; gap: 14px; margin-bottom: 10px; flex-wrap: wrap; }
@@ -268,29 +258,25 @@
 
     <div style="margin-top: 2rem;">
       <h2 style="border-bottom: none; margin-bottom: 0.8rem;">자주 묻는 질문 (FAQ)</h2>
-      <div class="accordion-item active">
-        <div class="accordion-header" onclick="toggleAccordion(this)">
-          <span>Q1. 브라우저를 닫거나 컴퓨터를 재부팅해도 작성 중인 글이 안전한가요?</span>
-          <span class="accordion-arrow">▲</span>
+      <div class="faq-static-list">
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q1. 브라우저를 닫거나 컴퓨터를 재부팅해도 작성 중인 글이 안전한가요?</div>
+          <div class="faq-static-a">
+            네, 안전합니다. ByteCheck는 이용자가 타이핑하는 즉시 브라우저의 로컬 스토리지에 데이터를 안전하게 임시 보관하므로, 브라우저가 비정상적으로 종료되더라도 동일한 브라우저로 재접속 시 이전 작성 내용이 복구됩니다. 단, 브라우저의 '인터넷 사용 기록 삭제'를 실행하면 로컬 데이터가 소멸되므로 별도 백업을 권장합니다.
+          </div>
         </div>
-        <div class="accordion-body">
-          네, 안전합니다. ByteCheck는 이용자가 타이핑하는 즉시 브라우저의 로컬 스토리지에 데이터를 안전하게 임시 보관하므로, 브라우저가 비정상적으로 종료되더라도 동일한 브라우저로 재접속 시 이전 작성 내용이 복구됩니다. 단, 브라우저의 '인터넷 사용 기록 삭제'를 실행하면 로컬 데이터가 소멸되므로 별도 백업을 권장합니다.
-        </div>
-      </div>
 
-      <div class="accordion-item">
-        <div class="accordion-header" onclick="toggleAccordion(this)">
-          <span>Q2. 제 브라우저에서 쿠키를 완전히 차단해도 계산기를 쓸 수 있나요?</span>
-          <span class="accordion-arrow">▼</span>
-        </div>
-        <div class="accordion-body">
-          네, 가능합니다. 브라우저 설정에서 제3자 쿠키를 차단하더라도 글자수 계산, 연봉 실수령액 계산 등 ByteCheck의 모든 핵심 계산기 기능은 정상적으로 작동합니다.
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q2. 제 브라우저에서 쿠키를 완전히 차단해도 계산기를 쓸 수 있나요?</div>
+          <div class="faq-static-a">
+            네, 가능합니다. 브라우저 설정에서 제3자 쿠키를 차단하더라도 글자수 계산, 연봉 실수령액 계산 등 ByteCheck의 모든 핵심 계산기 기능은 정상적으로 작동합니다.
+          </div>
         </div>
       </div>
     </div>
 
     <p style="margin-top: 36px; font-size: 0.85rem; color: #94a3b8; text-align: right;">
-      공고일자: 2026년 10월 17일 | 최근 개정 및 시행일자: 2026년 10월 30일
+      공고일자: 2026년 10월 17일 | 최근 개정 및 시행일자: 2026년 12월 1일
     </p>
   </main>
 
@@ -325,23 +311,5 @@
     </div>
   </footer>
 
-  <script>
-    function toggleAccordion(header) {
-      const item = header.parentElement;
-      const arrow = header.querySelector('.accordion-arrow');
-      const isActive = item.classList.contains('active');
-      
-      document.querySelectorAll('.accordion-item').forEach(el => {
-        el.classList.remove('active');
-        const a = el.querySelector('.accordion-arrow');
-        if (a) a.innerText = '▼';
-      });
-
-      if (!isActive) {
-        item.classList.add('active');
-        if (arrow) arrow.innerText = '▲';
-      }
-    }
-  </script>
 </body>
 </html>
