@@ -147,7 +147,7 @@
     @media (max-width: 1024px) { .calc-grid { grid-template-columns: 1fr; } }
 
     .card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
-    .card h2 { font-size: 1.2rem; font-weight: 800; margin-bottom: 1.2rem; color: var(--secondary); display: flex; align-items: center; gap: 0.5rem; }
+    .card h2 { font-size: 1.15rem; font-weight: 800; margin-bottom: 1rem; color: var(--secondary); display: flex; align-items: center; gap: 0.5rem; }
 
     .form-group { margin-bottom: 1.4rem; width: 100%; }
     .form-group:last-child { margin-bottom: 0; }
@@ -169,23 +169,27 @@
     .check-title { display: flex; align-items: center; font-size: 0.92rem; font-weight: 700; color: #1e293b; }
     .check-score { font-size: 0.82rem; font-weight: 800; color: var(--primary); background: #eff6ff; padding: 3px 8px; border-radius: 6px; white-space: nowrap; }
 
-    .right-col-wrap { display: flex; flex-direction: column; gap: 18px; }
-    .right-col-wrap > .card:last-child { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    /* 우측 사이드바 3개 카드 균등 분배로 제목-본문 간 빈 공간 제거 */
+    .right-col-wrap { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
 
     .total-score-box {
-      text-align: center; background: #0f172a; color: #fff; padding: 1.6rem;
-      border-radius: var(--radius); margin-bottom: 1.25rem;
+      text-align: center; background: #0f172a; color: #fff; padding: 1.4rem;
+      border-radius: var(--radius); margin-bottom: 1.1rem;
     }
-    .total-score-label { font-size: 0.85rem; color: #94a3b8; font-weight: 700; text-transform: uppercase; }
-    .total-score-num { font-size: 2.8rem; font-weight: 900; color: #38bdf8; margin: 0.2rem 0; line-height: 1; }
-    .total-score-cap { font-size: 0.82rem; color: #cbd5e1; font-weight: 600; }
-    .score-breakdown { list-style: none; font-size: 0.88rem; }
-    .score-breakdown li { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px dashed var(--border); }
+    .total-score-label { font-size: 0.82rem; color: #94a3b8; font-weight: 700; text-transform: uppercase; }
+    .total-score-num { font-size: 2.6rem; font-weight: 900; color: #38bdf8; margin: 0.2rem 0; line-height: 1; }
+    .total-score-cap { font-size: 0.8rem; color: #cbd5e1; font-weight: 600; }
+    .score-breakdown { list-style: none; font-size: 0.86rem; }
+    .score-breakdown li { display: flex; justify-content: space-between; padding: 0.42rem 0; border-bottom: 1px dashed var(--border); }
     .score-breakdown li:last-child { border-bottom: none; }
 
-    .rule-summary-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.84rem; color: #334155; line-height: 1.55; }
-    .rule-summary-list li { background: #f8fafc; padding: 10px 12px; border-radius: 8px; border-left: 3.5px solid var(--primary); }
+    .rule-summary-list { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 0.82rem; color: #334155; line-height: 1.5; }
+    .rule-summary-list li { background: #f8fafc; padding: 9px 11px; border-radius: 8px; border-left: 3.5px solid var(--primary); }
     .rule-summary-list strong { color: #0f172a; display: block; margin-bottom: 2px; }
+
+    .roadmap-steps { display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem; color: #334155; }
+    .roadmap-step-item { display: flex; align-items: flex-start; gap: 8px; background: #eff6ff; padding: 8px 10px; border-radius: 8px; border: 1px solid #bfdbfe; }
+    .step-badge { background: var(--primary); color: #fff; font-size: 0.72rem; font-weight: 800; padding: 2px 6px; border-radius: 4px; flex-shrink: 0; margin-top: 2px; }
 
     /* SEO Article & Table Styling */
     .seo-article { margin-top: 2.5rem; background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 2.2rem; box-shadow: var(--shadow); }
@@ -422,7 +426,7 @@
             <div class="total-score-cap" id="display-cap-info">기관 최대 한도: 20점 만점</div>
           </div>
 
-          <h3 style="font-size: 0.95rem; margin-bottom: 0.6rem; font-weight: 800;">항목별 가산점 명세</h3>
+          <h3 style="font-size: 0.92rem; margin-bottom: 0.5rem; font-weight: 800;">항목별 가산점 명세</h3>
           <ul class="score-breakdown">
             <li><span>한국사능력검정:</span> <strong id="det-hist">0점</strong></li>
             <li><span>컴퓨터활용/사무:</span> <strong id="det-oa">0점</strong></li>
@@ -431,9 +435,9 @@
             <li><span>어학스피킹 우대:</span> <strong id="det-spk">0점</strong></li>
           </ul>
 
-          <div style="margin-top: 1.25rem; padding: 0.85rem; background: #f8fafc; border-radius: 8px; font-size: 0.82rem; color: #475569; border: 1.5px solid var(--border);">
+          <div style="margin-top: 1rem; padding: 0.8rem; background: #f8fafc; border-radius: 8px; font-size: 0.81rem; color: #475569; border: 1.5px solid var(--border);">
             <strong style="color: #0f172a;">서류 통과 진단 의견:</strong>
-            <p id="eval-message" style="margin-top: 0.3rem;">자격증을 체크하여 목표 기관별 서류 통과 가능성을 진단해 보세요.</p>
+            <p id="eval-message" style="margin-top: 0.25rem;">자격증을 체크하여 목표 기관별 서류 통과 가능성을 진단해 보세요.</p>
           </div>
         </div>
 
@@ -453,6 +457,24 @@
               발표 예정이거나 갱신 전 만료된 자격증 번호 기재 시 허위 기재로 불합격 처리되므로 주의하세요.
             </li>
           </ul>
+        </div>
+
+        <div class="card">
+          <h2>🏅 단기 가산점 확보 추천 순서</h2>
+          <div class="roadmap-steps">
+            <div class="roadmap-step-item">
+              <span class="step-badge">1단계</span>
+              <div><strong>한국사능력검정 1급 (약 3~4주)</strong><br>유효기간 부담이 적고 전 공공기관 공통 적용</div>
+            </div>
+            <div class="roadmap-step-item">
+              <span class="step-badge">2단계</span>
+              <div><strong>컴퓨터활용능력 1급 (약 4~6주)</strong><br>상시시험으로 단기 합격 후 최고 배점 확보</div>
+            </div>
+            <div class="roadmap-step-item">
+              <span class="step-badge">3단계</span>
+              <div><strong>어학 말하기 & 한국어 (약 3주)</strong><br>토스·오픽 IH 이상 및 KBS한국어로 변별력 완성</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
