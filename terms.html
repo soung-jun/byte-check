@@ -6,12 +6,12 @@
   <title>서비스 이용약관 | ByteCheck</title>
   <meta name="description" content="ByteCheck 취업 유틸리티 플랫폼의 서비스 이용 조건, 권리 및 의무, 운영 정책 안내입니다.">
   <link rel="canonical" href="https://bytechecktool.com/terms.html">
-  <link rel="stylesheet" href="style.css">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bytechecktool.com/terms.html">
   <meta property="og:title" content="서비스 이용약관 | ByteCheck">
   <meta property="og:description" content="ByteCheck 취업 지원 플랫폼 서비스 이용약관 및 운영 정책">
+  <meta property="og:site_name" content="ByteCheck">
 
   <script type="application/ld+json">
   {
@@ -26,7 +26,7 @@
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://bytechecktool.com/#website",
-          "url": "https://bytechecktool.com",
+          "url": "https://bytechecktool.com/",
           "name": "ByteCheck"
         }
       },
@@ -35,26 +35,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "ByteCheck에서 무료 제공하는 이력서 서식을 상업적으로 재배포할 수 있나요?",
+            "name": "ByteCheck 서식을 편집해서 공기업 실제 입사지원서로 제출해도 되나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "불가능합니다. ByteCheck가 자체 개발한 8종의 표준 이력서 및 직무수행계획서 서식은 구직자 개인의 비영리적 취업 준비 목적으로만 자유롭게 수정 및 제출이 가능하며, 상업적 재판매나 타 사이트 무단 배포는 지식재산권 규정에 따라 엄격히 금지됩니다."
+              "text": "네, 가능합니다. 배포되는 8종 서식(신입 표준, 공기업 블라인드, 경력기술서, 직무수행계획서 등)은 공공기관 및 대기업 표준 규격에 맞추어 설계되었으므로 본인의 필요에 맞게 자유롭게 수정하여 실제 원서 접수에 활용하실 수 있습니다."
             }
           },
           {
             "@type": "Question",
-            "name": "바이트 계산기 결과와 실제 채용 홈페이지의 글자수가 다를 수 있나요?",
+            "name": "계산기 오류나 기업 규격 변경 사항은 어디로 제보하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ByteCheck는 웹 표준 UTF-8(3Byte) 및 전통적인 EUC-KR(2Byte) 전산망 공식 알고리즘을 준용합니다. 다만 개별 채용 대행사(사람인, 잡코리아 등) 솔루션의 줄바꿈 개행문자 처리 차이로 미세한 오차가 발생할 수 있으므로, 제한 글자수 대비 15~20Byte 내외의 안전 여유를 두고 작성하시는 것을 권장합니다."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "서비스 이용을 위해 회원가입이나 유료 결제가 필요한가요?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "아닙니다. ByteCheck의 모든 기능(바이트 계산기, 연봉 실수령액 계산기, 어학 D-Day, 공기업 가산점 시뮬레이터, 서식 갤러리)은 별도의 회원가입이나 비용 결제 없이 100% 무료로 이용하실 수 있습니다."
+              "text": "서비스 화면 하단의 '문의하기(Contact Us)' 페이지 또는 공식 이메일(tiptodaylab@gmail.com)로 변경된 기업명과 요강 링크를 전달해 주시면 확인 후 연산 알고리즘을 갱신합니다."
             }
           }
         ]
@@ -119,12 +111,10 @@
     .guide-callout { background: #eff6ff; border-left: 4px solid var(--primary); padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 0.92rem; line-height: 1.75; color: #334155; }
     .guide-callout strong { color: #1e40af; }
 
-    .accordion-item { border: 1.5px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #ffffff; overflow: hidden; }
-    .accordion-header { padding: 13px 16px; background: #f8fafc; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 800; font-size: 0.92rem; color: #0f172a; }
-    .accordion-body { padding: 15px 16px; display: none; border-top: 1.5px solid var(--border); font-size: 0.88rem; color: #334155; line-height: 1.75; }
-    .accordion-item.active .accordion-body { display: block; }
-    .accordion-arrow { font-size: 0.8rem; transition: transform 0.2s; }
-    .accordion-item.active .accordion-arrow { transform: rotate(180deg); }
+    .faq-static-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-static-item { border: 1.5px solid var(--border); border-radius: 8px; background: #ffffff; overflow: hidden; }
+    .faq-static-q { padding: 13px 16px; background: #f8fafc; font-weight: 800; font-size: 0.93rem; color: #0f172a; border-bottom: 1px solid var(--border); }
+    .faq-static-a { padding: 14px 16px; font-size: 0.89rem; color: #334155; line-height: 1.75; }
 
     footer { background: #ffffff; border-top: 2px solid var(--border); padding: 32px 20px; font-size: 0.84rem; color: var(--text-muted); line-height: 1.8; text-align: center; margin-top: 40px; }
     .footer-nav { display: flex; justify-content: center; gap: 14px; margin-bottom: 10px; flex-wrap: wrap; }
@@ -211,29 +201,25 @@
 
     <div style="margin-top: 2rem;">
       <h2 style="border-bottom: none; margin-bottom: 0.8rem;">자주 묻는 질문 (FAQ)</h2>
-      <div class="accordion-item active">
-        <div class="accordion-header" onclick="toggleAccordion(this)">
-          <span>Q1. ByteCheck 서식을 편집해서 공기업 실제 입사지원서로 제출해도 되나요?</span>
-          <span class="accordion-arrow">▲</span>
+      <div class="faq-static-list">
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q1. ByteCheck 서식을 편집해서 공기업 실제 입사지원서로 제출해도 되나요?</div>
+          <div class="faq-static-a">
+            네, 가능합니다. 배포되는 8종 서식(신입 표준, 공기업 블라인드, 경력기술서, 직무수행계획서 등)은 공공기관 및 대기업 표준 규격에 맞추어 설계되었으므로 본인의 필요에 맞게 자유롭게 수정하여 실제 원서 접수에 활용하실 수 있습니다.
+          </div>
         </div>
-        <div class="accordion-body">
-          네, 가능합니다. 배포되는 8종 서식(신입 표준, 공기업 블라인드, 경력기술서, 직무수행계획서 등)은 공공기관 및 대기업 표준 규격에 맞추어 설계되었으므로 본인의 필요에 맞게 자유롭게 수정하여 실제 원서 접수에 활용하실 수 있습니다.
-        </div>
-      </div>
 
-      <div class="accordion-item">
-        <div class="accordion-header" onclick="toggleAccordion(this)">
-          <span>Q2. 계산기 오류나 기업 규격 변경 사항은 어디로 제보하나요?</span>
-          <span class="accordion-arrow">▼</span>
-        </div>
-        <div class="accordion-body">
-          서비스 화면 하단의 '문의하기(Contact Us)' 페이지 또는 공식 이메일(tiptodaylab@gmail.com)로 변경된 기업명과 요강 링크를 전달해 주시면 개발팀에서 즉시 검증 후 연산 알고리즘을 갱신합니다.
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q2. 계산기 오류나 기업 규격 변경 사항은 어디로 제보하나요?</div>
+          <div class="faq-static-a">
+            서비스 화면 하단의 '문의하기(Contact Us)' 페이지 또는 공식 이메일(tiptodaylab@gmail.com)로 변경된 기업명과 요강 링크를 전달해 주시면 확인 후 연산 알고리즘을 갱신합니다.
+          </div>
         </div>
       </div>
     </div>
 
     <p style="margin-top: 36px; font-size: 0.85rem; color: #94a3b8; text-align: right;">
-      공고일자: 2026년 10월 17일 | 최근 개정 및 시행일자: 2026년 10월 30일
+      공고일자: 2026년 10월 17일 | 최근 개정 및 시행일자: 2026년 12월 1일
     </p>
   </main>
 
@@ -268,23 +254,5 @@
     </div>
   </footer>
 
-  <script>
-    function toggleAccordion(header) {
-      const item = header.parentElement;
-      const arrow = header.querySelector('.accordion-arrow');
-      const isActive = item.classList.contains('active');
-      
-      document.querySelectorAll('.accordion-item').forEach(el => {
-        el.classList.remove('active');
-        const a = el.querySelector('.accordion-arrow');
-        if (a) a.innerText = '▼';
-      });
-
-      if (!isActive) {
-        item.classList.add('active');
-        if (arrow) arrow.innerText = '▲';
-      }
-    }
-  </script>
 </body>
 </html>
