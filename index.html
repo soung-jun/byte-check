@@ -6,11 +6,11 @@
   <meta name="google-site-verification" content="e2Xv_NBgGvblX0V8f9y4zCfq69IzqaWOJ7M26LolfEk" />
   <link rel="canonical" href="https://bytechecktool.com/" />
   <title>ByteCheck - 자소서 바이트 계산기 & 취업 서류 서식 센터</title>
-  <meta name="description" content="공기업 UTF-8 3Byte, 대기업 EUC-KR 2Byte 실시간 글자수 계산기, 줄바꿈 2바이트 연산 선택, 목표 글자수 게이지, 고용노동부 기준 블라인드 채용 감점 단어 검출, 맞춤형 공채 D-Day 타이머, 표준 이력서 무료 다운로드.">
-  <meta name="keywords" content="자소서 바이트 계산기, 글자수 줄이기, 공기업 3바이트, 대기업 2바이트, 자소서 문항 관리, 블라인드 채용 감점, 공채 마감 타이머, 이력서 양식 다운로드, ByteCheck">
+  <meta name="description" content="공기업 UTF-8 3Byte, 기업 전산망 EUC-KR 2Byte 실시간 글자수 계산기, 줄바꿈 2바이트 연산 선택, 목표 글자수 게이지, 블라인드 채용 감점 단어 검출, 표준 자소서 기본 문항 템플릿 및 이력서 무료 다운로드.">
+  <meta name="keywords" content="자소서 바이트 계산기, 글자수 세기, 글자수 줄이기, 3바이트 계산기, 2바이트 계산기, 자소서 기본 문항, 중소기업 자소서 양식, 블라인드 채용 감점, 이력서 양식 다운로드, ByteCheck">
   
-  <meta property="og:title" content="ByteCheck - 자소서 바이트 계산기 & 올인원 대시보드">
-  <meta property="og:description" content="문항별 2B/3B 실시간 계산, 전체 문항 합산, 맞춤 공채 타이머, 바이트 다이어트">
+  <meta property="og:title" content="ByteCheck - 자소서 바이트 계산기 & 올인원 서식 센터">
+  <meta property="og:description" content="문항별 2B/3B 실시간 계산, 전체 문항 합산, 표준 자소서 문항 템플릿, 바이트 다이어트">
   <meta property="og:url" content="https://bytechecktool.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ByteCheck">
@@ -28,7 +28,7 @@
         "@type": "WebApplication",
         "name": "ByteCheck 자소서 바이트 계산기",
         "url": "https://bytechecktool.com/",
-        "description": "공기업 UTF-8 3Byte, 대기업 EUC-KR 2Byte 실시간 연산 및 자소서 문항별 분할 관리 툴",
+        "description": "공기업 UTF-8 3Byte, 기업 전산망 EUC-KR 2Byte 실시간 연산 및 자소서 문항별 분할 관리 툴",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "All",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
@@ -41,7 +41,7 @@
             "name": "엔터(줄바꿈)는 왜 2바이트로 계산되나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "윈도우 운영체제와 엔터프라이즈 데이터베이스(대다수 대기업 채용 서버)는 줄바꿈을 캐리지 리턴(CR, 1B)과 라인 피드(LF, 1B)가 결합된 2Byte 개행으로 처리합니다."
+              "text": "윈도우 운영체제와 기업 채용 데이터베이스는 줄바꿈을 캐리지 리턴(CR, 1B)과 라인 피드(LF, 1B)가 결합된 2Byte 개행으로 처리합니다."
             }
           },
           {
@@ -274,12 +274,14 @@
     .prompt-chip strong { display: block; font-size: 0.88rem; color: #0f172a; margin-bottom: 2px; }
     .prompt-chip span { font-size: 0.78rem; color: var(--text-muted); }
 
-    .accordion-item { border: 1.5px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #ffffff; overflow: hidden; }
-    .accordion-header { padding: 12px 14px; background: #f8fafc; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 800; font-size: 0.92rem; color: #0f172a; }
-    .accordion-body { padding: 14px; display: none; border-top: 1.5px solid var(--border); font-size: 0.88rem; color: #334155; line-height: 1.7; }
-    .accordion-item.active .accordion-body { display: block; }
-    .accordion-arrow { font-size: 0.8rem; transition: transform 0.2s; }
-    .accordion-item.active .accordion-arrow { transform: rotate(180deg); }
+    .checklist-box { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.84rem; color: #334155; line-height: 1.5; }
+    .checklist-box li { background: #f8fafc; padding: 9px 11px; border-radius: 8px; border-left: 3.5px solid var(--primary); }
+    .checklist-box strong { color: #0f172a; display: block; margin-bottom: 2px; }
+
+    .faq-static-list { display: flex; flex-direction: column; gap: 12px; }
+    .faq-static-item { border: 1.5px solid var(--border); border-radius: 8px; background: #ffffff; overflow: hidden; }
+    .faq-static-q { padding: 12px 14px; background: #f8fafc; font-weight: 800; font-size: 0.94rem; color: #0f172a; border-bottom: 1px solid var(--border); }
+    .faq-static-a { padding: 13px 15px; font-size: 0.88rem; color: #334155; line-height: 1.75; }
 
     .seo-article {
       margin-top: 25px; margin-bottom: 25px; background: #ffffff; border: 2px solid var(--border);
@@ -346,7 +348,7 @@
   <div class="dashboard-container">
     
     <div class="print-header">
-      <h2 style="font-size: 18pt;">2026 입사지원 서류 최종 검증본</h2>
+      <h2 style="font-size: 18pt;">입사지원 서류 최종 검증본</h2>
       <p id="printDate" style="font-size: 10pt; color: #555; margin-top: 4px;">출력 일자: </p>
     </div>
 
@@ -359,7 +361,7 @@
           👥 누적 검증자: <strong id="totalRealVisitors">...</strong> 명
         </div>
       </div>
-      <div class="real-guide-text">⚡ 공기업 UTF-8 3Byte 및 대기업 2Byte 실시간 정밀 연산 가동 중</div>
+      <div class="real-guide-text">⚡ 공기업 UTF-8 3Byte 및 일반 기업 2Byte 실시간 정밀 연산 가동 중</div>
     </div>
 
     <div class="dashboard-grid">
@@ -387,10 +389,10 @@
               <div class="target-row">
                 <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
                   <span style="font-weight: 800; color: #0f172a;">🎯 목표:</span>
-                  <button class="target-btn" onclick="setTargetLength(500, this)">500자</button>
-                  <button class="target-btn" onclick="setTargetLength(700, this)">700자</button>
-                  <button class="target-btn active" onclick="setTargetLength(1000, this)">1,000자</button>
-                  <button class="target-btn" onclick="setTargetLength(1500, this)">1,500자</button>
+                  <button class="target-btn" onclick="setTargetLength(500)">500자</button>
+                  <button class="target-btn" onclick="setTargetLength(700)">700자</button>
+                  <button class="target-btn active" onclick="setTargetLength(1000)">1,000자</button>
+                  <button class="target-btn" onclick="setTargetLength(1500)">1,500자</button>
                 </div>
                 <div style="display: flex; align-items: center; gap: 8px;">
                   <label style="font-size: 0.8rem; font-weight: 700; color: #475569; cursor: pointer;">
@@ -407,7 +409,7 @@
 
             <div class="editor-toolbar">
               <div style="display: flex; align-items: center; gap: 8px;">
-                <span id="activePresetBadge" style="font-size: 0.78rem; font-weight: 800; background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 4px;">범용 모드</span>
+                <span id="activePresetBadge" style="font-size: 0.78rem; font-weight: 800; background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 4px;">표준 범용 모드</span>
                 <div class="font-ctrl">
                   <button class="btn-font-sz" onclick="adjustFontSize(-1)" title="글자 작게">A-</button>
                   <button class="btn-font-sz" onclick="adjustFontSize(1)" title="글자 크게">A+</button>
@@ -436,11 +438,11 @@
                 <div class="stat-value" id="countWithoutSpace">0</div>
               </div>
               <div class="stat-box">
-                <div class="stat-title">대기업 (2Byte)</div>
+                <div class="stat-title">기업 전산 (2Byte)</div>
                 <div class="stat-value highlight" id="count2Byte">0 B</div>
               </div>
               <div class="stat-box">
-                <div class="stat-title">공기업 (3Byte)</div>
+                <div class="stat-title">웹/공기업 (3Byte)</div>
                 <div class="stat-value highlight" id="count3Byte">0 B</div>
               </div>
             </div>
@@ -494,7 +496,7 @@
           <div class="section-header-box">
             <div>
               <h2>📥 표준 이력서·자기소개서 무료 양식 갤러리</h2>
-              <p>취업 포털(사람인·잡코리아) 수준의 완성형 서식 8종. 사진 부착형, 경력형, 공기업 블라인드 표준 규격 지원</p>
+              <p>중소·중견기업부터 공공기관까지 바로 제출 가능한 표준 서식 8종 무료 제공</p>
             </div>
             <div class="filter-pills">
               <button type="button" class="filter-pill active" onclick="filterTemplates('all', this)">전체보기</button>
@@ -693,7 +695,7 @@
               <div class="tmpl-info-box">
                 <div>
                   <div class="tmpl-title">사무·행정 표준 표(Table) 서식</div>
-                  <div class="tmpl-desc">전통적이고 정돈된 바둑판형 테이블. 보수적인 기업문화나 중소·중견기업 입사지원에 가장 무난한 서식</div>
+                  <div class="tmpl-desc">전통적이고 정돈된 바둑판형 테이블. 중소·중견기업 입사지원에 가장 무난하게 통용되는 표준 서식</div>
                   <div class="tmpl-tags">
                     <span class="tmpl-tag">사무직</span>
                     <span class="tmpl-tag">기본표형</span>
@@ -773,11 +775,11 @@
           </div>
         </section>
 
-        <!-- 구글 애드센스 가치 창출형 심층 기술 및 합격 가이드라인 아티클 -->
+        <!-- 가치 창출형 심층 기술 및 합격 가이드라인 아티클 -->
         <article class="seo-article">
-          <h2>2026 자기소개서 바이트(Byte) 규격 분석 및 서류 검증 가이드</h2>
+          <h2>자기소개서 바이트(Byte) 규격 분석 및 표준 서류 작성 가이드</h2>
           <p>
-            입사지원서 접수 시 발생하는 글자수 오류의 대부분은 채용 포털의 <strong>문자 인코딩(Encoding) 규격 차이</strong>에서 발생합니다. 지원 기업의 전산망이 한글을 2바이트(EUC-KR)로 처리하는지, 3바이트(UTF-8)로 처리하는지 사전에 확인하지 않으면 접수 마감 직전 문장 잘림이나 제출 실패가 발생할 수 있습니다.
+            입사지원서 접수 시 발생하는 글자수 오류의 대부분은 채용 사이트 및 기업 자체 전산망의 <strong>문자 인코딩(Encoding) 규격 차이</strong>에서 발생합니다. 지원 기업의 시스템이 한글을 2바이트(EUC-KR)로 처리하는지, 3바이트(UTF-8)로 처리하는지 사전에 확인하지 않으면 접수 마감 직전 문장 잘림이나 제출 오류가 발생할 수 있습니다.
           </p>
 
           <div style="overflow-x: auto; margin: 18px 0;">
@@ -785,15 +787,15 @@
               <thead>
                 <tr style="background: #f1f5f9; border-bottom: 2px solid var(--border);">
                   <th style="padding: 10px 12px; color: #0f172a;">구분</th>
-                  <th style="padding: 10px 12px; color: #0f172a;">대기업 전산망 (EUC-KR)</th>
-                  <th style="padding: 10px 12px; color: #0f172a;">공기업/공공기관 (UTF-8)</th>
+                  <th style="padding: 10px 12px; color: #0f172a;">기업 자체 전산망 (EUC-KR)</th>
+                  <th style="padding: 10px 12px; color: #0f172a;">채용 포털 / 공공기관 (UTF-8)</th>
                 </tr>
               </thead>
               <tbody>
                 <tr style="border-bottom: 1px solid var(--border);">
                   <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">적용 대상</td>
-                  <td style="padding: 10px 12px;">삼성, SK, LG 등 자체 채용 포털</td>
-                  <td style="padding: 10px 12px;">한국전력, 코레일, 건보, 알리오 표준망</td>
+                  <td style="padding: 10px 12px;">대기업·중견기업 자체 채용 홈페이지</td>
+                  <td style="padding: 10px 12px;">사람인·잡코리아, 공공기관 표준 채용망</td>
                 </tr>
                 <tr style="border-bottom: 1px solid var(--border);">
                   <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">한글 1글자</td>
@@ -819,24 +821,23 @@
             </table>
           </div>
 
-          <h3>1. 주요 기업군별 실제 자기소개서 전산 산정 기준 비교</h3>
+          <h3>1. 중소·중견기업 및 일반 채용 포털 자소서 작성 핵심 전략</h3>
           <p>
-            국내 주요 채용 전산망은 크게 구형 엔터프라이즈 DB 기반의 2Byte 산정 방식과 최신 웹 표준 기반의 3Byte 또는 순수 글자수 제한 방식으로 나뉩니다. 지원 전 아래 기준표를 대조하여 초과 분량을 조율하십시오.
+            중소·중견기업 및 자유양식 채용에서는 특정 기업 고유의 난해한 질문보다 <strong>성장과정, 성격의 장단점, 지원동기, 입사 후 포부</strong>의 4대 표준 문항이 압도적으로 많이 활용됩니다. 인사담당자가 하루에 수십 통의 서류를 검토하므로, 추상적인 미사여구보다 직무 적합성을 한눈에 보여주는 구성이 유리합니다.
           </p>
           <ul>
-            <li><strong>삼성그룹 (Samsung Careers):</strong> 공백 포함 순수 글자수 기준(문항별 1,000~1,500자)을 적용하되, 내부 DB 저장 시 EUC-KR 2Byte로 환산되므로 특수 기호 사용을 지양해야 합니다.</li>
-            <li><strong>현대자동차·기아:</strong> 공백 포함 글자수 제한이 엄격하며, 줄바꿈(Enter) 1회를 2글자(2Byte)로 카운트하는 경우가 많아 20~30자 여유를 두는 것이 안전합니다.</li>
-            <li><strong>한국전력공사·국민건강보험공단 등 공기업:</strong> 정부 표준 채용 시스템을 사용하며 한글 1자를 3Byte(UTF-8)로 계산합니다. 예를 들어 '700자 이내(2,100 Byte)' 공고의 경우 영문과 숫자를 섞어 쓰면 한글만 쓸 때보다 더 많은 단어를 수록할 수 있습니다.</li>
-            <li><strong>사람인·잡코리아·인크루트 등 취업 포털:</strong> 기본 설정은 '공백 포함 글자수'이며, 기업별 커스텀 양식에서는 '공백 제외' 옵션을 별도로 지정하기도 합니다.</li>
+            <li><strong>두괄식 소제목 배치:</strong> 각 문항 최상단에 핵심 역량과 수치가 담긴 1줄 소제목을 배치하면 서류 검토 시간을 단축하고 가독성을 높일 수 있습니다.</li>
+            <li><strong>적정 분량 비율 유지:</strong> 문항당 500자~1,000자 제한일 때 최대 허용치의 85%~95% 수준을 채우는 것이 성실도와 내용 충실도 면에서 가장 이상적입니다.</li>
+            <li><strong>경력직·실무형 인재 어필:</strong> 신입이라도 인턴, 현장실습, 프로젝트, 아르바이트 경험을 단순 나열하지 말고 담당 역할과 개선 결과를 수치로 연결하십시오.</li>
           </ul>
 
-          <h3>2. 고용노동부 기준 블라인드 채용 감점 방지 3대 수칙</h3>
+          <h3>2. 고용노동부 기준 블라인드 채용 감점 방지 수칙</h3>
           <p>
-            공공기관 블라인드 평가 규정에 따라 지원자의 인적 사항을 유추할 수 있는 키워드는 전산 필터링 및 서류 평가에서 즉시 불이익을 받습니다.
+            공공기관 및 블라인드 전형을 도입한 일반 기업에서는 지원자의 편견 요소를 유추할 수 있는 키워드가 포함될 경우 전산 필터링 또는 평가 감점 대상이 됩니다.
           </p>
           <div style="background: #f8fafc; border-left: 4px solid var(--primary); padding: 12px 16px; margin-bottom: 16px; border-radius: 0 8px 8px 0;">
             <p style="margin: 0 0 6px 0;"><strong>🚫 절대 기재 금지 항목:</strong> 출신 학교명(대학교·고등학교), 가족 성명 및 직장/직업, 출신 지역명</p>
-            <p style="margin: 0; color: #1e40af;"><strong>✅ 공인 대체 표현:</strong> "OO대 전자공학" → "지방 국립대 전공", "공무원이신 부모님" → "원칙을 중시하는 가정환경"</p>
+            <p style="margin: 0; color: #1e40af;"><strong>✅ 권장 대체 표현:</strong> "OO대 전자공학" → "전공 수업을 통해", "공무원이신 부모님" → "원칙을 중시하는 가정환경"</p>
           </div>
 
           <h3>3. 줄바꿈(개행) 및 특수문자 안전 여유(Margin) 확보</h3>
@@ -853,54 +854,44 @@
           </ul>
         </article>
 
-        <!-- FAQ 아코디언 -->
-        <div class="card">
-          <div style="font-size: 1.05rem; font-weight: 800; margin-bottom: 12px; color: #0f172a;">💡 자주 묻는 질문 (FAQ) & 전산 규격 확인</div>
+        <!-- 정적 노출형 FAQ (크롤링 봇 가독성 100% 확보) -->
+        <section class="card">
+          <h2 style="font-size: 1.15rem; font-weight: 900; margin-bottom: 14px; color: #0f172a;">💡 자주 묻는 질문 (FAQ) & 전산 규격 확인</h2>
           
-          <div class="accordion-item active">
-            <div class="accordion-header" onclick="toggleAccordion(this)">
-              <span>Q1. 엔터(줄바꿈)는 왜 2바이트로 계산되나요?</span>
-              <span class="accordion-arrow">▲</span>
+          <div class="faq-static-list">
+            <div class="faq-static-item">
+              <div class="faq-static-q">Q1. 엔터(줄바꿈)는 왜 2바이트로 계산되나요?</div>
+              <div class="faq-static-a">
+                윈도우 운영체제와 기업 채용 데이터베이스는 줄바꿈을 캐리지 리턴(CR, 1B)과 라인 피드(LF, 1B)가 결합된 2Byte 개행으로 처리합니다. ByteCheck의 '줄바꿈 2Byte 계산' 옵션을 켜두시면 실제 접수 서버와 오차 없는 수치를 확인할 수 있습니다.
+              </div>
             </div>
-            <div class="accordion-body">
-              윈도우 운영체제와 엔터프라이즈 데이터베이스(대다수 대기업 채용 서버)는 줄바꿈을 캐리지 리턴(CR, 1B)과 라인 피드(LF, 1B)가 결합된 2Byte 개행으로 처리합니다. ByteCheck의 '줄바꿈 2Byte 계산' 옵션을 켜두시면 실제 접수 서버와 오차 없는 수치를 확인할 수 있습니다.
-            </div>
-          </div>
 
-          <div class="accordion-item">
-            <div class="accordion-header" onclick="toggleAccordion(this)">
-              <span>Q2. 공백 포함 글자수와 제외 글자수 중 무엇을 맞춰야 하나요?</span>
-              <span class="accordion-arrow">▼</span>
+            <div class="faq-static-item">
+              <div class="faq-static-q">Q2. 공백 포함 글자수와 제외 글자수 중 무엇을 맞춰야 하나요?</div>
+              <div class="faq-static-a">
+                공고에 별도 조건이 없다면 <strong>'공백 포함 글자수'</strong>가 표준입니다. 제한 글자수 대비 85%~95%를 충족하는 것이 성실도 면에서 가장 이상적인 평가를 받습니다.
+              </div>
             </div>
-            <div class="accordion-body">
-              공고에 별도 조건이 없다면 <strong>'공백 포함 글자수'</strong>가 표준입니다. 제한 글자수 대비 85%~95%를 충족하는 것이 성실도 면에서 가장 이상적인 평가를 받습니다.
-            </div>
-          </div>
 
-          <div class="accordion-item">
-            <div class="accordion-header" onclick="toggleAccordion(this)">
-              <span>Q3. 작성 중인 글이 외부 서버로 유출될 위험은 없나요?</span>
-              <span class="accordion-arrow">▼</span>
+            <div class="faq-static-item">
+              <div class="faq-static-q">Q3. 작성 중인 글이 외부 서버로 유출될 위험은 없나요?</div>
+              <div class="faq-static-a">
+                ByteCheck는 일체의 회원가입을 받지 않으며 작성된 텍스트를 자체 서버로 전송하지 않습니다. 모든 데이터는 브라우저 내부(LocalStorage)에서만 실시간 처리 및 보관됩니다.
+              </div>
             </div>
-            <div class="accordion-body">
-              ByteCheck는 일체의 회원가입을 받지 않으며 작성된 텍스트를 자체 서버로 전송하지 않습니다. 모든 데이터는 브라우저 내부(LocalStorage)에서만 실시간 처리 및 보관됩니다.
-            </div>
-          </div>
 
-          <div class="accordion-item">
-            <div class="accordion-header" onclick="toggleAccordion(this)">
-              <span>Q4. 마감 시간 직전 주의해야 할 사항은 무엇인가요?</span>
-              <span class="accordion-arrow">▼</span>
-            </div>
-            <div class="accordion-body">
-              마감 당일 2~3시간 전부터는 동시 접속자 폭증으로 전산 세션이 끊길 수 있습니다. ByteCheck의 [📋 복사] 기능으로 로컬 메모장에 최종본을 백업해 둔 후 최소 1시간 전 최종 제출을 완료하시는 것을 권장합니다.
+            <div class="faq-static-item">
+              <div class="faq-static-q">Q4. 마감 시간 직전 주의해야 할 사항은 무엇인가요?</div>
+              <div class="faq-static-a">
+                마감 당일 2~3시간 전부터는 동시 접속자 폭증으로 전산 세션이 끊길 수 있습니다. ByteCheck의 [📋 복사] 기능으로 로컬 메모장에 최종본을 백업해 둔 후 최소 1시간 전 최종 제출을 완료하시는 것을 권장합니다.
+              </div>
             </div>
           </div>
-        </div>
+        </section>
 
       </div>
 
-      <!-- [우측 사이드바] -->
+      <!-- [우측 사이드바: 범용 표준 문항 템플릿 & 체크리스트 보강] -->
       <div>
         
         <div class="sidebar-widget">
@@ -912,8 +903,8 @@
           <div id="customTimerArea" style="display: none;"></div>
 
           <div class="custom-timer-form">
-            <strong style="color: #0f172a; display: block; margin-bottom: 6px;">🎯 공채 마감일 직접 등록</strong>
-            <input type="text" id="myCompName" placeholder="기업명 (예: 현대자동차)" maxlength="15">
+            <strong style="color: #0f172a; display: block; margin-bottom: 6px;">🎯 지원 기업 마감일 직접 등록</strong>
+            <input type="text" id="myCompName" placeholder="지원 기업명 입력" maxlength="15">
             <input type="datetime-local" id="myCompDate">
             <button class="btn-custom-timer" onclick="saveCustomTimer()">타이머 등록 및 실시간 가동</button>
           </div>
@@ -921,26 +912,54 @@
 
         <div class="sidebar-widget">
           <div class="widget-title">
-            <span>🏢 기업별 빈출 문항 템플릿</span>
+            <span>📋 표준 자소서 기본 문항 템플릿</span>
           </div>
           <div class="prompt-chip-list">
-            <div class="prompt-chip" onclick="loadCompanyPrompt('samsung')">
-              <strong>삼성그룹</strong>
-              <span>EUC-KR (2B) • 문항당 1,000자 • 4대 문항 자동 세팅</span>
+            <div class="prompt-chip" onclick="loadStandardPrompt('sme_basic')">
+              <strong>중소·중견기업 표준 4대 문항</strong>
+              <span>성장과정 · 장단점 · 지원동기 · 입사포부 (각 700자)</span>
             </div>
-            <div class="prompt-chip" onclick="loadCompanyPrompt('hyundai')">
-              <strong>현대자동차</strong>
-              <span>글자수 엄격 • 공백포함 글자수 기준 템플릿</span>
+            <div class="prompt-chip" onclick="loadStandardPrompt('job_skill')">
+              <strong>직무 역량 중심 실무형 템플릿</strong>
+              <span>핵심역량 · 문제해결 · 협업사례 · 직무목표 (각 1,000자)</span>
             </div>
-            <div class="prompt-chip" onclick="loadCompanyPrompt('kepco')">
-              <strong>한국전력공사</strong>
-              <span>UTF-8 (3B) • NCS 직무역량 기반 4개 문항</span>
+            <div class="prompt-chip" onclick="loadStandardPrompt('public_ncs')">
+              <strong>공공기관 NCS 블라인드 표준형</strong>
+              <span>UTF-8 (3B) • 직업윤리 · 의사소통 · 문제해결 (각 700자)</span>
             </div>
-            <div class="prompt-chip" onclick="loadCompanyPrompt('nhis')">
-              <strong>국민건강보험공단</strong>
-              <span>UTF-8 (3B) • 직업윤리 및 대인관계 문항</span>
+            <div class="prompt-chip" onclick="loadStandardPrompt('career_summary')">
+              <strong>경력직 핵심 성과 기술서 양식</strong>
+              <span>경력요약 · 프로젝트 KPI · 이직사유 · 기여방안 (각 1,000자)</span>
             </div>
           </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <div class="widget-title">
+            <span>✅ 최종 제출 전 5대 필수 점검</span>
+          </div>
+          <ul class="checklist-box">
+            <li>
+              <strong>1. 회사명·직무명 오기재 확인</strong>
+              타 기업 지원서에 썼던 회사명이나 직무명이 본문에 남아있지 않은지 반드시 재확인하세요.
+            </li>
+            <li>
+              <strong>2. 줄바꿈 포함 바이트 여유 확보</strong>
+              제출 버튼 클릭 시 줄바꿈이 2Byte로 환산되어 마지막 문장이 잘리지 않도록 20B 이상 여유를 두세요.
+            </li>
+            <li>
+              <strong>3. 특수기호 깨짐(물음표) 방지</strong>
+              한글 워드(HWP)에서 복사한 특수 글머리 기호(▪, •) 대신 기본 하이픈(-)이나 대괄호([])를 사용하세요.
+            </li>
+            <li>
+              <strong>4. 두괄식 핵심 결론 배치</strong>
+              각 문단 첫 문장에 지원자의 강점과 성과 수치가 명확히 드러나는지 점검하세요.
+            </li>
+            <li>
+              <strong>5. 맞춤법 및 비문 최종 교정</strong>
+              '되/돼', '로서/로써' 등 기본적인 맞춤법 오류는 서류 감점의 주원인이 됩니다.
+            </li>
+          </ul>
         </div>
 
       </div>
@@ -1253,46 +1272,46 @@
       showToast('🛡 블라인드 감점어가 안전한 표준 표현으로 치환되었습니다!');
     }
 
-    function loadCompanyPrompt(company) {
+    function loadStandardPrompt(type) {
       const prompts = {
-        samsung: {
-          badge: "삼성그룹 (2B/1000자)",
-          target: 1000,
-          q1: "[취미/특기 및 존경인물 (각 40자, 100자)]\n- 취미/특기:\n- 존경인물 및 이유:\n\n[자기소개 문항 1]\n삼성전자를 지원한 이유와 입사 후 회사에서 이루고 싶은 꿈을 기술하십시오. (1,000자 이내)",
-          q2: "[자기소개 문항 2]\n본인의 성장과정을 간략히 기술하되 현재의 자신에게 가장 큰 영향을 끼친 사건, 인물 등을 포함하여 기술하십시오. (1,500자 이내)",
-          q3: "[자기소개 문항 3]\n최근 사회이슈 중 중요하다고 생각되는 한 가지를 선택하고 이에 관한 자신의 견해를 기술하십시오. (1,000자 이내)",
-          q4: "[자기소개 문항 4]\n지원 직무 관련 본인의 전공 역량 및 프로젝트 수행 경험을 기술하십시오. (1,000자 이내)"
-        },
-        hyundai: {
-          badge: "현대자동차 (글자수 엄격)",
-          target: 1000,
-          q1: "[현대자동차 문항 1]\n자신이 회사를 선택할 때의 기준과 현대자동차가 그 기준에 적합한 이유를 기술해 주십시오. (1,000자 이내)",
-          q2: "[현대자동차 문항 2]\n지원 직무와 관련된 본인의 핵심 역량과 이를 개발하기 위해 노력했던 경험을 구체적으로 서술해 주십시오. (1,000자 이내)",
-          q3: "[현대자동차 문항 3]\n도전적인 목표를 세우고 이를 달성하기 위해 끈기 있게 노력했던 경험을 기술해 주십시오. (1,000자 이내)",
-          q4: "[현대자동차 문항 4]\n조직 또는 팀의 목표를 달성하는 과정에서 발생한 갈등을 해결했던 경험을 기술해 주십시오. (1,000자 이내)"
-        },
-        kepco: {
-          badge: "한국전력공사 (UTF-8 3B)",
+        sme_basic: {
+          badge: "중소·중견기업 표준 4대 문항",
           target: 700,
-          q1: "[한국전력공사 문항 1]\n한국전력공사의 4대 인재상 중 본인과 가장 부합하는 한 가지를 선택하여 그에 부합함을 입증할 수 있는 경험을 기술해 주십시오. (700자 / 2,100 Byte)",
-          q2: "[한국전력공사 문항 2]\n공동의 과업을 수행하는 과정에서 본인과 다른 의견을 가진 구성원과 원활하게 소통하여 합의를 이끌어낸 경험을 서술해 주십시오. (700자 / 2,100 Byte)",
-          q3: "[한국전력공사 문항 3]\n귀하가 지원한 직무와 관련하여 전문성을 확보하기 위해 기울인 노력과 이를 실무에 어떻게 적용할 수 있는지 기술해 주십시오. (700자 / 2,100 Byte)",
-          q4: "[한국전력공사 문항 4]\n원칙을 준수하며 공정하게 업무를 처리하여 타인에게 신뢰를 얻었던 경험을 구체적으로 기술해 주십시오. (700자 / 2,100 Byte)"
+          q1: "[문항 1. 성장과정]\n본인의 성장과정과 가치관 형성에 가장 큰 영향을 미친 경험에 대해 기술해 주십시오. (700자 이내)\n\n",
+          q2: "[문항 2. 성격의 장단점]\n본인의 성격상 강점과 보완해야 할 단점을 구체적인 사례를 들어 기술해 주십시오. (700자 이내)\n\n",
+          q3: "[문항 3. 지원동기]\n당사에 지원하게 된 동기와 지원 직무를 수행하기 위해 준비한 노력을 기술해 주십시오. (700자 이내)\n\n",
+          q4: "[문항 4. 입사 후 포부]\n입사 후 단기 및 중장기 목표와 회사의 발전에 기여할 수 있는 방안을 기술해 주십시오. (700자 이내)\n\n"
         },
-        nhis: {
-          badge: "국민건강보험공단 (UTF-8 3B)",
+        job_skill: {
+          badge: "직무 역량 중심 실무형",
+          target: 1000,
+          q1: "[문항 1. 직무 핵심 역량]\n지원 분야와 관련된 본인의 핵심 역량과 이를 입증할 수 있는 실무·프로젝트 경험을 기술해 주십시오. (1,000자 이내)\n\n",
+          q2: "[문항 2. 문제해결 사례]\n예상치 못한 문제나 난관에 직면했을 때 원인을 분석하고 창의적으로 해결한 경험을 기술해 주십시오. (1,000자 이내)\n\n",
+          q3: "[문항 3. 협업 및 소통 경험]\n팀워크를 발휘하여 공동의 목표를 달성하거나 구성원 간 의견 차이를 조율한 경험을 기술해 주십시오. (1,000자 이내)\n\n",
+          q4: "[문항 4. 직무 비전 및 실행계획]\n입사 후 담당 직무에서 성과를 창출하기 위한 구체적인 실행 계획을 기술해 주십시오. (1,000자 이내)\n\n"
+        },
+        public_ncs: {
+          badge: "공공기관 NCS 블라인드형 (3B)",
           target: 700,
-          q1: "[건보 문항 1]\n자신이 속한 조직이나 집단에서 원칙과 절차를 준수하여 공정하게 과업을 완수한 경험을 기술해 주십시오. (700자 / 2,100 Byte)",
-          q2: "[건보 문항 2]\n자신의 이익보다 공동의 목표를 우선시하여 헌신적으로 과업에 기여했던 경험을 서술해 주십시오. (700자 / 2,100 Byte)",
-          q3: "[건보 문항 3]\n예상치 못한 문제에 부딪혔을 때 문제의 원인을 다각도로 분석하여 해결한 사례를 기술해 주십시오. (700자 / 2,100 Byte)",
-          q4: "[건보 문항 4]\n다양한 배경을 가진 사람들과 원활히 소통하고 협력하여 긍정적인 결과를 도출한 경험을 기술해 주십시오. (700자 / 2,100 Byte)"
+          q1: "[문항 1. 직업윤리 및 원칙 준수]\n원칙과 절차를 준수하여 공정하게 업무를 처리하거나 신뢰를 얻었던 경험을 기술해 주십시오. (700자 / 2,100 Byte)\n\n",
+          q2: "[문항 2. 의사소통 및 갈등 해결]\n타인과 다른 의견을 조율하고 원활한 소통을 통해 합의를 이끌어낸 경험을 기술해 주십시오. (700자 / 2,100 Byte)\n\n",
+          q3: "[문항 3. 문제해결 및 자원관리]\n제한된 시간과 자원 속에서 체계적인 계획을 수립하여 과업을 완수한 경험을 기술해 주십시오. (700자 / 2,100 Byte)\n\n",
+          q4: "[문항 4. 자기개발 및 직무전문성]\n지원 직무와 관련된 전문성을 높이기 위해 꾸준히 노력한 과정과 실무 적용 방안을 기술해 주십시오. (700자 / 2,100 Byte)\n\n"
+        },
+        career_summary: {
+          badge: "경력직 핵심 성과 기술형",
+          target: 1000,
+          q1: "[문항 1. 핵심 경력 요약]\n총 경력 기간 동안 수행한 주요 업무 영역과 본인의 대표 전문 분야를 요약해 주십시오. (1,000자 이내)\n\n",
+          q2: "[문항 2. 대표 프로젝트 및 정량 성과]\n이전 직장에서 주도적으로 수행한 프로젝트의 역할, 해결 과제, 정량적 성과(KPI)를 기술해 주십시오. (1,000자 이내)\n\n",
+          q3: "[문항 3. 이직 사유 및 지원동기]\n이직을 결심하게 된 계기와 당사의 해당 직무를 선택한 이유를 기술해 주십시오. (1,000자 이내)\n\n",
+          q4: "[문항 4. 입사 후 기여 방안]\n보유한 실무 노하우를 바탕으로 당사 조직에 즉각적으로 기여할 수 있는 바를 기술해 주십시오. (1,000자 이내)\n\n"
         }
       };
 
-      const sel = prompts[company];
+      const sel = prompts[type];
       if (!sel) return;
 
-      if (confirm(`'${sel.badge}'의 실제 빈출 자소서 문항 1~4를 불러오시겠습니까? (기존 내용은 덮어씌워집니다)`)) {
+      if (confirm(`'${sel.badge}' 표준 문항 1~4를 에디터에 세팅하시겠습니까? (기존 작성 내용은 덮어씌워집니다)`)) {
         localStorage.setItem('bytecheck_q_1', sel.q1);
         localStorage.setItem('bytecheck_q_2', sel.q2);
         localStorage.setItem('bytecheck_q_3', sel.q3);
@@ -1306,24 +1325,7 @@
           if (idx === 0) b.classList.add('active'); else b.classList.remove('active');
         });
         analyzeText();
-        showToast(`✅ ${sel.badge} 4대 문항 세팅 완료!`);
-      }
-    }
-
-    function toggleAccordion(header) {
-      const item = header.parentElement;
-      const arrow = header.querySelector('.accordion-arrow');
-      const isActive = item.classList.contains('active');
-      
-      document.querySelectorAll('.accordion-item').forEach(el => {
-        el.classList.remove('active');
-        const a = el.querySelector('.accordion-arrow');
-        if (a) a.innerText = '▼';
-      });
-
-      if (!isActive) {
-        item.classList.add('active');
-        if (arrow) arrow.innerText = '▲';
+        showToast(`✅ ${sel.badge} 세팅 완료!`);
       }
     }
 
