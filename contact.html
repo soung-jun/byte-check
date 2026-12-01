@@ -6,12 +6,12 @@
   <title>문의하기 (Contact Us) | ByteCheck</title>
   <meta name="description" content="ByteCheck 서비스 오류 신고, 기업별 바이트 규격 제보, 제휴 문의 창구입니다. 투명하고 신속한 피드백을 제공합니다.">
   <link rel="canonical" href="https://bytechecktool.com/contact.html">
-  <link rel="stylesheet" href="style.css">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bytechecktool.com/contact.html">
   <meta property="og:title" content="문의하기 (Contact Us) | ByteCheck">
   <meta property="og:description" content="ByteCheck 서비스 오류 신고, 기업별 전산 규격 제보 및 제휴 문의 창구">
+  <meta property="og:site_name" content="ByteCheck">
 
   <script type="application/ld+json">
   {
@@ -26,7 +26,7 @@
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://bytechecktool.com/#website",
-          "url": "https://bytechecktool.com",
+          "url": "https://bytechecktool.com/",
           "name": "ByteCheck"
         }
       },
@@ -35,26 +35,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "특정 기업의 자소서 바이트 규격이 변경된 경우 어떻게 제보하나요?",
+            "name": "특정 기업의 자소서 글자수 계산 결과가 공식 채용창과 다르면 어떻게 하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "공식 이메일(tiptodaylab@gmail.com) 또는 온라인 간편 문의 폼을 통해 채용 공고 링크나 캡처본을 함께 접수해 주시면 개발팀에서 검증 후 24시간 이내에 실시간 계산기에 반영합니다."
+              "text": "기업 채용 시스템에 따라 줄바꿈(Enter)을 1바이트로 인식하거나 윈도우 표준 개행인 2바이트(CR+LF)로 인식하는 방식의 차이가 있을 수 있습니다. 자소서 에디터 상단의 '줄바꿈 2Byte 계산' 체크박스를 끄거나 켜서 대조해 보신 후, 여전히 오차가 발생한다면 해당 기업명과 함께 본 문의 창구로 제보해 주시면 검증 후 알고리즘을 갱신합니다."
             }
           },
           {
             "@type": "Question",
-            "name": "문의 메일을 보낸 후 회신까지 얼마나 걸리나요?",
+            "name": "서식 파일(.doc) 다운로드가 차단되거나 열리지 않습니다.",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "접수된 문의는 평일 기준 24시간~48시간 이내에 담당자가 직접 이메일로 답변을 회신해 드립니다. 주말 및 공휴일 접수 건은 돌아오는 첫 영업일에 순차적으로 처리됩니다."
+              "text": "일부 사내 보안망이나 스마트폰 환경에서는 외부 워드 파일 다운로드가 차단될 수 있습니다. 브라우저의 팝업 차단 설정을 해제하시거나 크롬(Chrome) 또는 사파리(Safari) 최신 버전에서 다운로드를 시도해 주시기 바라며, 오류가 지속될 경우 문의 주시면 개별 서식 파일을 이메일로 전송해 드립니다."
             }
           },
           {
             "@type": "Question",
-            "name": "문의 접수 시 입력한 성명과 이메일은 어떻게 관리되나요?",
+            "name": "무료 제공되는 이력서 서식을 상업적으로 재배포할 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "입력하신 정보는 오직 문의 사항 확인 및 답변 회신 목적으로만 일시 사용되며, 별도의 마케팅 데이터베이스에 저장되거나 제3자에게 제공되지 않고 처리 완료 후 안전하게 파기됩니다."
+              "text": "ByteCheck에서 무료 배포하는 이력서 및 자기소개서 양식 8종은 구직자 개인의 취업 목적으로 자유롭게 수정 및 제출이 가능합니다. 단, 사전 서면 동의 없이 서식을 유료로 판매하거나 타 상업적 웹사이트에 무단 복제하여 게시하는 행위는 엄격히 금지됩니다."
             }
           }
         ]
@@ -140,12 +140,10 @@
     .btn-send { width: 100%; background: var(--primary); color: #fff; border: none; padding: 13px; border-radius: 8px; font-size: 1rem; font-weight: 800; cursor: pointer; transition: background 0.2s; }
     .btn-send:hover { background: var(--primary-hover); }
 
-    .accordion-item { border: 1.5px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #ffffff; overflow: hidden; }
-    .accordion-header { padding: 13px 16px; background: #f8fafc; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 800; font-size: 0.92rem; color: #0f172a; }
-    .accordion-body { padding: 15px 16px; display: none; border-top: 1.5px solid var(--border); font-size: 0.88rem; color: #334155; line-height: 1.75; }
-    .accordion-item.active .accordion-body { display: block; }
-    .accordion-arrow { font-size: 0.8rem; transition: transform 0.2s; }
-    .accordion-item.active .accordion-arrow { transform: rotate(180deg); }
+    .faq-static-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-static-item { border: 1.5px solid var(--border); border-radius: 8px; background: #ffffff; overflow: hidden; }
+    .faq-static-q { padding: 13px 16px; background: #f8fafc; font-weight: 800; font-size: 0.93rem; color: #0f172a; border-bottom: 1px solid var(--border); }
+    .faq-static-a { padding: 14px 16px; font-size: 0.89rem; color: #334155; line-height: 1.75; }
 
     footer { background: #ffffff; border-top: 2px solid var(--border); padding: 32px 20px; font-size: 0.84rem; color: var(--text-muted); line-height: 1.8; text-align: center; margin-top: 40px; }
     .footer-nav { display: flex; justify-content: center; gap: 14px; margin-bottom: 10px; flex-wrap: wrap; }
@@ -253,33 +251,26 @@
     </div>
 
     <h2>자주 묻는 질문 (FAQ)</h2>
-    <div class="accordion-item active">
-      <div class="accordion-header" onclick="toggleAccordion(this)">
-        <span>Q1. 특정 기업의 자소서 글자수 계산 결과가 공식 채용창과 다르면 어떻게 하나요?</span>
-        <span class="accordion-arrow">▲</span>
+    <div class="faq-static-list">
+      <div class="faq-static-item">
+        <div class="faq-static-q">Q1. 특정 기업의 자소서 글자수 계산 결과가 공식 채용창과 다르면 어떻게 하나요?</div>
+        <div class="faq-static-a">
+          기업 채용 시스템에 따라 줄바꿈(Enter)을 1바이트로 인식하거나 윈도우 표준 개행인 2바이트(CR+LF)로 인식하는 방식의 차이가 있을 수 있습니다. 자소서 에디터 상단의 '줄바꿈 2Byte 계산' 체크박스를 끄거나 켜서 대조해 보신 후, 여전히 오차가 발생한다면 해당 기업명과 함께 본 문의 창구로 제보해 주시면 검증 후 알고리즘을 갱신합니다.
+        </div>
       </div>
-      <div class="accordion-body">
-        기업 채용 시스템에 따라 줄바꿈(Enter)을 1바이트로 인식하거나 윈도우 표준 개행인 2바이트(CR+LF)로 인식하는 방식의 차이가 있을 수 있습니다. 자소서 에디터 상단의 '줄바꿈 2Byte 계산' 체크박스를 끄거나 켜서 대조해 보신 후, 여전히 오차가 발생한다면 해당 기업명과 함께 본 문의 창구로 제보해 주시면 즉시 검증하여 알고리즘을 갱신합니다.
-      </div>
-    </div>
 
-    <div class="accordion-item">
-      <div class="accordion-header" onclick="toggleAccordion(this)">
-        <span>Q2. 서식 파일(.doc) 다운로드가 차단되거나 열리지 않습니다.</span>
-        <span class="accordion-arrow">▼</span>
+      <div class="faq-static-item">
+        <div class="faq-static-q">Q2. 서식 파일(.doc) 다운로드가 차단되거나 열리지 않습니다.</div>
+        <div class="faq-static-a">
+          일부 사내 보안망이나 스마트폰 환경에서는 외부 워드 파일 다운로드가 차단될 수 있습니다. 브라우저의 팝업 차단 설정을 해제하시거나 크롬(Chrome) 또는 사파리(Safari) 최신 버전에서 다운로드를 시도해 주시기 바라며, 오류가 지속될 경우 문의 주시면 개별 서식 파일을 이메일로 전송해 드립니다.
+        </div>
       </div>
-      <div class="accordion-body">
-        일부 사내 보안망이나 스마트폰 환경에서는 외부 워드 파일 다운로드가 차단될 수 있습니다. 브라우저의 팝업 차단 설정을 해제하시거나 크롬(Chrome) 또는 사파리(Safari) 최신 버전에서 다운로드를 시도해 주시기 바라며, 오류가 지속될 경우 문의 주시면 개별 서식 파일을 이메일로 전송해 드립니다.
-      </div>
-    </div>
 
-    <div class="accordion-item">
-      <div class="accordion-header" onclick="toggleAccordion(this)">
-        <span>Q3. 무료 제공되는 이력서 서식을 상업적으로 재배포할 수 있나요?</span>
-        <span class="accordion-arrow">▼</span>
-      </div>
-      <div class="accordion-body">
-        ByteCheck에서 무료 배포하는 이력서 및 자기소개서 양식 8종은 구직자 개인의 취업 목적으로 자유롭게 수정 및 제출이 가능합니다. 단, 사전 서면 동의 없이 서식을 유료로 판매하거나 타 상업적 웹사이트에 무단 복제하여 게시하는 행위는 엄격히 금지됩니다.
+      <div class="faq-static-item">
+        <div class="faq-static-q">Q3. 무료 제공되는 이력서 서식을 상업적으로 재배포할 수 있나요?</div>
+        <div class="faq-static-a">
+          ByteCheck에서 무료 배포하는 이력서 및 자기소개서 양식 8종은 구직자 개인의 취업 목적으로 자유롭게 수정 및 제출이 가능합니다. 단, 사전 서면 동의 없이 서식을 유료로 판매하거나 타 상업적 웹사이트에 무단 복제하여 게시하는 행위는 엄격히 금지됩니다.
+        </div>
       </div>
     </div>
 
@@ -341,23 +332,6 @@
   </footer>
 
   <script>
-    function toggleAccordion(header) {
-      const item = header.parentElement;
-      const arrow = header.querySelector('.accordion-arrow');
-      const isActive = item.classList.contains('active');
-      
-      document.querySelectorAll('.accordion-item').forEach(el => {
-        el.classList.remove('active');
-        const a = el.querySelector('.accordion-arrow');
-        if (a) a.innerText = '▼';
-      });
-
-      if (!isActive) {
-        item.classList.add('active');
-        if (arrow) arrow.innerText = '▲';
-      }
-    }
-
     function handleSendMail(e) {
       e.preventDefault();
       const name = document.getElementById('cName').value;
