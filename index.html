@@ -140,9 +140,15 @@
     .real-badge strong { color: #60a5fa; }
     .real-guide-text { color: #94a3b8; font-weight: 500; font-size: 0.82rem; }
 
-    .dashboard-grid { display: grid; grid-template-columns: 1fr 360px; gap: 24px; align-items: start; }
+    /* 상단 2단 그리드: 좌측 에디터와 우측 사이드바 높이가 자연스럽게 균형을 이루도록 설계 */
+    .dashboard-grid { display: grid; grid-template-columns: 1fr 370px; gap: 20px; align-items: stretch; margin-bottom: 24px; }
+    .grid-left-col { display: flex; flex-direction: column; }
+    .grid-left-col > main.card { flex: 1; margin-bottom: 0; display: flex; flex-direction: column; }
+    .grid-right-col { display: flex; flex-direction: column; gap: 16px; }
+    .grid-right-col > .sidebar-widget { margin-bottom: 0; }
+    .grid-right-col > .sidebar-widget:last-child { flex: 1; }
 
-    .card { background: var(--card-bg); border-radius: 12px; border: 2px solid var(--border); padding: 20px; box-shadow: var(--shadow-sm); margin-bottom: 20px; }
+    .card { background: var(--card-bg); border-radius: 12px; border: 2px solid var(--border); padding: 22px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
     .card-highlight { border: 2.5px solid #93c5fd; box-shadow: var(--shadow-md); }
 
     .tab-nav { display: flex; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid var(--border); padding-bottom: 8px; }
@@ -177,7 +183,7 @@
     .btn-font-sz { border: none; background: transparent; padding: 4px 8px; font-size: 0.78rem; font-weight: 800; cursor: pointer; }
     .btn-font-sz:hover { background: #f1f5f9; }
 
-    textarea { width: 100%; height: 320px; padding: 16px; border: 2px solid var(--border); border-radius: 8px; font-size: 1.02rem; line-height: 1.7; resize: vertical; outline: none; color: var(--text); transition: font-size 0.15s; }
+    textarea { width: 100%; height: 420px; padding: 16px; border: 2px solid var(--border); border-radius: 8px; font-size: 1.02rem; line-height: 1.7; resize: vertical; outline: none; color: var(--text); transition: font-size 0.15s; }
     textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15); }
 
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
@@ -196,19 +202,18 @@
     .quick-fix-btn { background: #ffffff; border: 1px solid #d97706; border-radius: 4px; padding: 2px 6px; margin: 0 4px; font-size: 0.78rem; font-weight: 800; color: #92400e; cursor: pointer; }
     .quick-fix-btn:hover { background: #fde68a; }
 
-    .resume-center-wrap { margin-top: 25px; margin-bottom: 25px; }
-    .section-header-box { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 14px; flex-wrap: wrap; gap: 10px; }
-    .section-header-box h2 { font-size: 1.25rem; font-weight: 900; color: #0f172a; letter-spacing: -0.02em; }
-    .section-header-box p { font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }
+    .section-header-box { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+    .section-header-box h2 { font-size: 1.3rem; font-weight: 900; color: #0f172a; letter-spacing: -0.02em; }
+    .section-header-box p { font-size: 0.88rem; color: var(--text-muted); margin-top: 3px; }
 
-    .filter-pills { display: flex; gap: 5px; flex-wrap: wrap; }
+    .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; }
     .filter-pill {
-      padding: 4px 10px; font-size: 0.8rem; font-weight: 700; border-radius: 20px;
+      padding: 5px 12px; font-size: 0.82rem; font-weight: 700; border-radius: 20px;
       border: 1.5px solid var(--border); background: #fff; cursor: pointer; color: var(--text-muted); transition: 0.2s;
     }
     .filter-pill.active, .filter-pill:hover { background: #0f172a; color: #fff; border-color: #0f172a; }
 
-    .template-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .template-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
     @media (max-width: 1024px) { .template-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 600px) { .template-grid { grid-template-columns: 1fr; } }
 
@@ -220,11 +225,11 @@
     .tmpl-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--primary); }
 
     .tmpl-preview-box {
-      background: #f1f5f9; padding: 14px; height: 180px; display: flex; flex-direction: column;
+      background: #f1f5f9; padding: 14px; height: 170px; display: flex; flex-direction: column;
       justify-content: center; align-items: center; border-bottom: 1.5px solid var(--border); position: relative;
     }
     .doc-mini-sheet {
-      width: 110px; height: 145px; background: #ffffff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.12);
+      width: 105px; height: 138px; background: #ffffff; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.12);
       border-radius: 3px; padding: 7px; display: flex; flex-direction: column; gap: 4px;
     }
     .doc-line-hdr { height: 8px; background: #cbd5e1; border-radius: 2px; width: 60%; }
@@ -238,54 +243,55 @@
     .doc-tbl-row { height: 3px; background: #f1f5f9; border-radius: 1px; }
 
     .tmpl-badge {
-      position: absolute; top: 8px; left: 8px; font-size: 0.7rem; font-weight: 800;
-      padding: 2px 6px; border-radius: 4px; background: rgba(15, 23, 42, 0.85); color: #fff;
+      position: absolute; top: 8px; left: 8px; font-size: 0.72rem; font-weight: 800;
+      padding: 2px 7px; border-radius: 4px; background: rgba(15, 23, 42, 0.85); color: #fff;
     }
 
-    .tmpl-info-box { padding: 12px; display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between; }
-    .tmpl-title { font-size: 0.92rem; font-weight: 800; color: #0f172a; margin-bottom: 3px; }
-    .tmpl-desc { font-size: 0.78rem; color: var(--text-muted); line-height: 1.4; margin-bottom: 8px; }
+    .tmpl-info-box { padding: 14px; display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between; }
+    .tmpl-title { font-size: 0.96rem; font-weight: 800; color: #0f172a; margin-bottom: 4px; }
+    .tmpl-desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.45; margin-bottom: 10px; }
     .tmpl-tags { display: flex; gap: 4px; margin-bottom: 10px; flex-wrap: wrap; }
-    .tmpl-tag { font-size: 0.7rem; background: #f1f5f9; color: #475569; padding: 2px 5px; border-radius: 4px; font-weight: 700; }
+    .tmpl-tag { font-size: 0.72rem; background: #f1f5f9; color: #475569; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
     .tmpl-down-btn {
-      width: 100%; padding: 7px; background: var(--primary); color: #fff; border: none; border-radius: 6px;
-      font-size: 0.82rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px;
+      width: 100%; padding: 8px; background: var(--primary); color: #fff; border: none; border-radius: 6px;
+      font-size: 0.84rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px;
       transition: background 0.2s;
     }
     .tmpl-down-btn:hover { background: var(--primary-hover); }
 
-    .sidebar-widget { background: #ffffff; border: 2px solid var(--border); border-radius: 12px; padding: 18px; margin-bottom: 18px; box-shadow: var(--shadow-sm); }
-    .widget-title { font-size: 1.05rem; font-weight: 800; color: #0f172a; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
+    .sidebar-widget { background: #ffffff; border: 2px solid var(--border); border-radius: 12px; padding: 16px; box-shadow: var(--shadow-sm); }
+    .widget-title { font-size: 1rem; font-weight: 800; color: #0f172a; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; }
 
-    .timer-card { background: #eff6ff; border: 2px solid #93c5fd; border-radius: 10px; padding: 12px; text-align: center; margin-bottom: 10px; }
-    .timer-badge { display: inline-block; font-size: 0.72rem; font-weight: 800; background: var(--primary); color: #fff; padding: 2px 6px; border-radius: 4px; margin-bottom: 3px; }
-    .timer-company { font-size: 0.95rem; font-weight: 800; color: #0f172a; }
-    .timer-deadline-text { font-size: 0.75rem; color: #64748b; margin-top: 1px; }
-    .timer-countdown { font-size: 1.35rem; font-weight: 900; color: var(--primary); letter-spacing: 0.5px; margin-top: 3px; font-family: monospace; }
+    .timer-card { background: #eff6ff; border: 2px solid #93c5fd; border-radius: 10px; padding: 10px; text-align: center; margin-bottom: 8px; }
+    .timer-badge { display: inline-block; font-size: 0.7rem; font-weight: 800; background: var(--primary); color: #fff; padding: 2px 6px; border-radius: 4px; margin-bottom: 2px; }
+    .timer-company { font-size: 0.92rem; font-weight: 800; color: #0f172a; }
+    .timer-deadline-text { font-size: 0.74rem; color: #64748b; margin-top: 1px; }
+    .timer-countdown { font-size: 1.25rem; font-weight: 900; color: var(--primary); letter-spacing: 0.5px; margin-top: 2px; font-family: monospace; }
 
-    .custom-timer-form { background: #f8fafc; border: 1.5px dashed var(--border-dark); border-radius: 8px; padding: 10px; margin-top: 10px; font-size: 0.82rem; }
+    .custom-timer-form { background: #f8fafc; border: 1.5px dashed var(--border-dark); border-radius: 8px; padding: 10px; font-size: 0.82rem; }
     .custom-timer-form input { width: 100%; padding: 6px 8px; border: 1px solid var(--border); border-radius: 4px; margin-bottom: 6px; font-size: 0.82rem; }
-    .btn-custom-timer { width: 100%; background: #0f172a; color: #fff; border: none; padding: 6px; border-radius: 4px; font-weight: 800; cursor: pointer; }
+    .btn-custom-timer { width: 100%; background: #0f172a; color: #fff; border: none; padding: 7px; border-radius: 4px; font-weight: 800; cursor: pointer; }
     .btn-custom-timer:hover { background: #334155; }
 
-    .prompt-chip-list { display: flex; flex-direction: column; gap: 8px; }
-    .prompt-chip { background: #f8fafc; border: 1.5px solid var(--border); border-radius: 8px; padding: 10px 12px; text-align: left; cursor: pointer; transition: all 0.2s; }
+    .prompt-chip-list { display: flex; flex-direction: column; gap: 7px; }
+    .prompt-chip { background: #f8fafc; border: 1.5px solid var(--border); border-radius: 8px; padding: 9px 11px; text-align: left; cursor: pointer; transition: all 0.2s; }
     .prompt-chip:hover { border-color: var(--primary); background: #eff6ff; }
-    .prompt-chip strong { display: block; font-size: 0.88rem; color: #0f172a; margin-bottom: 2px; }
-    .prompt-chip span { font-size: 0.78rem; color: var(--text-muted); }
+    .prompt-chip strong { display: block; font-size: 0.86rem; color: #0f172a; margin-bottom: 1px; }
+    .prompt-chip span { font-size: 0.76rem; color: var(--text-muted); }
 
-    .checklist-box { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.84rem; color: #334155; line-height: 1.5; }
-    .checklist-box li { background: #f8fafc; padding: 9px 11px; border-radius: 8px; border-left: 3.5px solid var(--primary); }
-    .checklist-box strong { color: #0f172a; display: block; margin-bottom: 2px; }
+    .checklist-box { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 0.8rem; color: #334155; line-height: 1.45; }
+    .checklist-box li { background: #f8fafc; padding: 7px 10px; border-radius: 6px; border-left: 3px solid var(--primary); }
+    .checklist-box strong { color: #0f172a; display: block; margin-bottom: 1px; }
 
-    .faq-static-list { display: flex; flex-direction: column; gap: 12px; }
-    .faq-static-item { border: 1.5px solid var(--border); border-radius: 8px; background: #ffffff; overflow: hidden; }
+    .faq-grid-2col { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    @media (max-width: 768px) { .faq-grid-2col { grid-template-columns: 1fr; } }
+    .faq-static-item { border: 1.5px solid var(--border); border-radius: 8px; background: #ffffff; overflow: hidden; display: flex; flex-direction: column; }
     .faq-static-q { padding: 12px 14px; background: #f8fafc; font-weight: 800; font-size: 0.94rem; color: #0f172a; border-bottom: 1px solid var(--border); }
-    .faq-static-a { padding: 13px 15px; font-size: 0.88rem; color: #334155; line-height: 1.75; }
+    .faq-static-a { padding: 14px 15px; font-size: 0.88rem; color: #334155; line-height: 1.75; flex: 1; }
 
     .seo-article {
-      margin-top: 25px; margin-bottom: 25px; background: #ffffff; border: 2px solid var(--border);
-      border-radius: 12px; padding: 32px 28px; box-shadow: var(--shadow-sm);
+      background: #ffffff; border: 2px solid var(--border);
+      border-radius: 12px; padding: 32px 28px; box-shadow: var(--shadow-sm); margin-bottom: 24px;
     }
     .seo-article h2 { font-size: 1.45rem; font-weight: 900; color: #0f172a; margin-bottom: 1.2rem; border-left: 5px solid var(--primary); padding-left: 12px; }
     .seo-article h3 { font-size: 1.15rem; font-weight: 800; color: #0f172a; margin: 1.8rem 0 0.8rem 0; }
@@ -305,6 +311,7 @@
 
     @media (max-width: 1024px) {
       .dashboard-grid { grid-template-columns: 1fr; }
+      textarea { height: 320px; }
     }
 
     @media (max-width: 768px) {
@@ -318,7 +325,7 @@
 
     @media print {
       body { background: #fff; padding: 0; }
-      header, nav, .real-stat-bar, .tab-nav, .question-tabs, .target-bar-wrap, .editor-toolbar, .stats-grid, .total-summary-bar, .alert-panel, .resume-center-wrap, .dashboard-grid > div:last-child, .floating-box, footer, #resumeText { display: none !important; }
+      header, nav, .real-stat-bar, .tab-nav, .question-tabs, .target-bar-wrap, .editor-toolbar, .stats-grid, .total-summary-bar, .alert-panel, .resume-center-wrap, .grid-right-col, .seo-article, .faq-section-wrap, .floating-box, footer, #resumeText { display: none !important; }
       .dashboard-grid { display: block; }
       .card { border: none; padding: 0; }
       .print-header { display: block !important; margin-bottom: 20px; border-bottom: 2px solid #000; padding-bottom: 10px; }
@@ -364,10 +371,10 @@
       <div class="real-guide-text">⚡ 공기업 UTF-8 3Byte 및 일반 기업 2Byte 실시간 정밀 연산 가동 중</div>
     </div>
 
+    <!-- [상단 2단 그리드: 좌측 에디터 + 우측 사이드바 높이를 동일하게 정렬하여 여백 제거] -->
     <div class="dashboard-grid">
       
-      <div>
-        
+      <div class="grid-left-col">
         <main class="card card-highlight">
           
           <div class="tab-nav">
@@ -491,408 +498,10 @@
           </div>
 
         </main>
-
-        <section class="resume-center-wrap card" id="resumeGallerySection">
-          <div class="section-header-box">
-            <div>
-              <h2>📥 표준 이력서·자기소개서 무료 양식 갤러리</h2>
-              <p>중소·중견기업부터 공공기관까지 바로 제출 가능한 표준 서식 8종 무료 제공</p>
-            </div>
-            <div class="filter-pills">
-              <button type="button" class="filter-pill active" onclick="filterTemplates('all', this)">전체보기</button>
-              <button type="button" class="filter-pill" onclick="filterTemplates('new', this)">신입/인턴</button>
-              <button type="button" class="filter-pill" onclick="filterTemplates('career', this)">경력직</button>
-              <button type="button" class="filter-pill" onclick="filterTemplates('blind', this)">공기업/블라인드</button>
-            </div>
-          </div>
-
-          <div class="template-grid" id="template-card-container">
-            <!-- Template 1 -->
-            <div class="tmpl-card" data-category="new">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge">신입 BEST</span>
-                <div class="doc-mini-sheet">
-                  <div class="doc-line-hdr blue"></div>
-                  <div class="doc-grid-mini">
-                    <div class="doc-pic-box"></div>
-                    <div class="doc-col-lines">
-                      <div class="doc-line-sub"></div>
-                      <div class="doc-line-sub"></div>
-                      <div class="doc-line-sub"></div>
-                    </div>
-                  </div>
-                  <div class="doc-table-mini">
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">신입 표준 입사지원서</div>
-                  <div class="tmpl-desc">사진 부착란, 기본 인적사항, 학력, 자격사항, 어학, 자소서 문항 정석 서식</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">신입</span>
-                    <span class="tmpl-tag">인턴</span>
-                    <span class="tmpl-tag">워드(.doc)</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('basic_new')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 2 -->
-            <div class="tmpl-card" data-category="career">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge" style="background:#0284c7;">경력 추천</span>
-                <div class="doc-mini-sheet">
-                  <div class="doc-line-hdr"></div>
-                  <div class="doc-table-mini" style="height: 50px;">
-                    <div class="doc-tbl-row" style="background:#bfdbfe;"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                  <div class="doc-table-mini" style="height: 30px; margin-top:2px;">
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">경력직 상세 경력기술서</div>
-                  <div class="tmpl-desc">프로젝트 성과, 담당 역할, 기여도, 보유 기술 스택을 표 형태로 강조하는 경력자 특화 양식</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">경력직</span>
-                    <span class="tmpl-tag">이직</span>
-                    <span class="tmpl-tag">성과중심</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('career_detail')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 3 -->
-            <div class="tmpl-card" data-category="blind">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge" style="background:#059669;">공기업 표준</span>
-                <div class="doc-mini-sheet">
-                  <div class="doc-line-hdr green"></div>
-                  <div style="font-size:7px; color:#94a3b8; margin: 3px 0 1px;">(사진/학벌/성별/나이 비공개)</div>
-                  <div class="doc-table-mini" style="height: 55px;">
-                    <div class="doc-tbl-row" style="background:#a7f3d0;"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">공기업 NCS 블라인드 표준형</div>
-                  <div class="tmpl-desc">사진·학벌·성별란 전면 배제. 직무기술서 기반 교육사항, 직무자격, 직무경험 중심 법정 규격</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">공기업</span>
-                    <span class="tmpl-tag">블라인드</span>
-                    <span class="tmpl-tag">공공기관</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('public_blind')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 4 -->
-            <div class="tmpl-card" data-category="new">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge" style="background:#7c3aed;">스타트업/IT</span>
-                <div class="doc-mini-sheet">
-                  <div style="background:#7c3aed; height:14px; border-radius:2px; margin-bottom:3px;"></div>
-                  <div class="doc-col-lines">
-                    <div class="doc-line-sub" style="width:80%;"></div>
-                    <div class="doc-line-sub" style="width:60%;"></div>
-                  </div>
-                  <div class="doc-table-mini" style="height:35px; margin-top:4px;">
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">모던 심플 비즈니스형</div>
-                  <div class="tmpl-desc">세련된 상단 컬러 바와 간결한 그리드 레이아웃. IT, 기획, 마케팅, 스타트업 서류에 최적화</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">모던</span>
-                    <span class="tmpl-tag">IT·마케팅</span>
-                    <span class="tmpl-tag">자유양식</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('modern_simple')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 5 -->
-            <div class="tmpl-card" data-category="career">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge">2단 레이아웃</span>
-                <div class="doc-mini-sheet" style="flex-direction:row; gap:3px;">
-                  <div style="width:35%; background:#f1f5f9; height:100%; border-radius:2px; padding:2px; display:flex; flex-direction:column; gap:3px;">
-                    <div class="doc-pic-box" style="height:25px;"></div>
-                    <div class="doc-line-sub"></div>
-                    <div class="doc-line-sub"></div>
-                  </div>
-                  <div style="width:65%; height:100%; display:flex; flex-direction:column; gap:3px;">
-                    <div class="doc-line-hdr blue" style="width:90%;"></div>
-                    <div class="doc-line-sub"></div>
-                    <div class="doc-table-mini" style="height:40px;">
-                      <div class="doc-tbl-row"></div>
-                      <div class="doc-tbl-row"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">좌우 2단 분할 포트폴리오형</div>
-                  <div class="tmpl-desc">좌측엔 인적사항 및 핵심 스킬 요약, 우측엔 상세 학력/경력/자소서를 배치한 가독성 중심 서식</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">2단분할</span>
-                    <span class="tmpl-tag">디자인</span>
-                    <span class="tmpl-tag">개발자</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('two_column')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 6 -->
-            <div class="tmpl-card" data-category="new">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge">행정/총무</span>
-                <div class="doc-mini-sheet">
-                  <div class="doc-line-hdr" style="margin:0 auto 3px auto; text-align:center;"></div>
-                  <div class="doc-table-mini" style="height:75px;">
-                    <div class="doc-tbl-row" style="background:#e2e8f0;"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">사무·행정 표준 표(Table) 서식</div>
-                  <div class="tmpl-desc">전통적이고 정돈된 바둑판형 테이블. 중소·중견기업 입사지원에 가장 무난하게 통용되는 표준 서식</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">사무직</span>
-                    <span class="tmpl-tag">기본표형</span>
-                    <span class="tmpl-tag">한글호환</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('classic_table')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 7 -->
-            <div class="tmpl-card" data-category="career">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge" style="background:#475569;">외국계/글로벌</span>
-                <div class="doc-mini-sheet">
-                  <div class="doc-line-hdr" style="width:40%; height:10px; margin-bottom:3px;"></div>
-                  <div class="doc-line-sub" style="width:90%;"></div>
-                  <div style="height:1px; background:#cbd5e1; margin:3px 0;"></div>
-                  <div class="doc-col-lines">
-                    <div class="doc-line-sub" style="width:70%; font-weight:bold;"></div>
-                    <div class="doc-line-sub" style="width:100%;"></div>
-                    <div class="doc-line-sub" style="width:85%;"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">영문 이력서 (English Resume)</div>
-                  <div class="tmpl-desc">Education, Experience, Skills, Awards 순서의 글로벌 스탠다드 레주메 1페이지 서식</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">외국계</span>
-                    <span class="tmpl-tag">영문CV</span>
-                    <span class="tmpl-tag">글로벌</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('english_resume')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-            <!-- Template 8 -->
-            <div class="tmpl-card" data-category="blind">
-              <div class="tmpl-preview-box">
-                <span class="tmpl-badge" style="background:#059669;">직무수행계획서</span>
-                <div class="doc-mini-sheet">
-                  <div class="doc-line-hdr green" style="width:70%; margin:0 auto 4px auto;"></div>
-                  <div class="doc-table-mini" style="height:30px;">
-                    <div class="doc-tbl-row"></div>
-                    <div class="doc-tbl-row"></div>
-                  </div>
-                  <div class="doc-col-lines" style="margin-top:4px;">
-                    <div class="doc-line-sub"></div>
-                    <div class="doc-line-sub"></div>
-                    <div class="doc-line-sub"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tmpl-info-box">
-                <div>
-                  <div class="tmpl-title">공기업 직무수행계획서 표준형</div>
-                  <div class="tmpl-desc">직무 이해도, 정책 목표, 추진 전략, 세부 추진 계획, 기대효과가 체계적으로 수납된 전문 서식</div>
-                  <div class="tmpl-tags">
-                    <span class="tmpl-tag">공기업</span>
-                    <span class="tmpl-tag">직무수행</span>
-                    <span class="tmpl-tag">경력직</span>
-                  </div>
-                </div>
-                <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('job_plan')">
-                  📥 무료 다운로드
-                </button>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- 가치 창출형 심층 기술 및 합격 가이드라인 아티클 -->
-        <article class="seo-article">
-          <h2>자기소개서 바이트(Byte) 규격 분석 및 표준 서류 작성 가이드</h2>
-          <p>
-            입사지원서 접수 시 발생하는 글자수 오류의 대부분은 채용 사이트 및 기업 자체 전산망의 <strong>문자 인코딩(Encoding) 규격 차이</strong>에서 발생합니다. 지원 기업의 시스템이 한글을 2바이트(EUC-KR)로 처리하는지, 3바이트(UTF-8)로 처리하는지 사전에 확인하지 않으면 접수 마감 직전 문장 잘림이나 제출 오류가 발생할 수 있습니다.
-          </p>
-
-          <div style="overflow-x: auto; margin: 18px 0;">
-            <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem; text-align: left; border: 1.5px solid var(--border);">
-              <thead>
-                <tr style="background: #f1f5f9; border-bottom: 2px solid var(--border);">
-                  <th style="padding: 10px 12px; color: #0f172a;">구분</th>
-                  <th style="padding: 10px 12px; color: #0f172a;">기업 자체 전산망 (EUC-KR)</th>
-                  <th style="padding: 10px 12px; color: #0f172a;">채용 포털 / 공공기관 (UTF-8)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style="border-bottom: 1px solid var(--border);">
-                  <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">적용 대상</td>
-                  <td style="padding: 10px 12px;">대기업·중견기업 자체 채용 홈페이지</td>
-                  <td style="padding: 10px 12px;">사람인·잡코리아, 공공기관 표준 채용망</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border);">
-                  <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">한글 1글자</td>
-                  <td style="padding: 10px 12px; color: var(--primary); font-weight: 700;">2 Byte</td>
-                  <td style="padding: 10px 12px; color: var(--primary); font-weight: 700;">3 Byte</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border);">
-                  <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">영문 / 숫자 / 공백</td>
-                  <td style="padding: 10px 12px;">1 Byte</td>
-                  <td style="padding: 10px 12px;">1 Byte</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border);">
-                  <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">줄바꿈 (Enter)</td>
-                  <td style="padding: 10px 12px;">2 Byte (CR+LF)</td>
-                  <td style="padding: 10px 12px;">1~2 Byte (시스템별 상이)</td>
-                </tr>
-                <tr>
-                  <td style="padding: 10px 12px; font-weight: bold; background: #fafafa;">1,000자 기준 용량</td>
-                  <td style="padding: 10px 12px; font-weight: 700;">약 2,000 Byte</td>
-                  <td style="padding: 10px 12px; font-weight: 700;">약 3,000 Byte</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3>1. 중소·중견기업 및 일반 채용 포털 자소서 작성 핵심 전략</h3>
-          <p>
-            중소·중견기업 및 자유양식 채용에서는 특정 기업 고유의 난해한 질문보다 <strong>성장과정, 성격의 장단점, 지원동기, 입사 후 포부</strong>의 4대 표준 문항이 압도적으로 많이 활용됩니다. 인사담당자가 하루에 수십 통의 서류를 검토하므로, 추상적인 미사여구보다 직무 적합성을 한눈에 보여주는 구성이 유리합니다.
-          </p>
-          <ul>
-            <li><strong>두괄식 소제목 배치:</strong> 각 문항 최상단에 핵심 역량과 수치가 담긴 1줄 소제목을 배치하면 서류 검토 시간을 단축하고 가독성을 높일 수 있습니다.</li>
-            <li><strong>적정 분량 비율 유지:</strong> 문항당 500자~1,000자 제한일 때 최대 허용치의 85%~95% 수준을 채우는 것이 성실도와 내용 충실도 면에서 가장 이상적입니다.</li>
-            <li><strong>경력직·실무형 인재 어필:</strong> 신입이라도 인턴, 현장실습, 프로젝트, 아르바이트 경험을 단순 나열하지 말고 담당 역할과 개선 결과를 수치로 연결하십시오.</li>
-          </ul>
-
-          <h3>2. 고용노동부 기준 블라인드 채용 감점 방지 수칙</h3>
-          <p>
-            공공기관 및 블라인드 전형을 도입한 일반 기업에서는 지원자의 편견 요소를 유추할 수 있는 키워드가 포함될 경우 전산 필터링 또는 평가 감점 대상이 됩니다.
-          </p>
-          <div style="background: #f8fafc; border-left: 4px solid var(--primary); padding: 12px 16px; margin-bottom: 16px; border-radius: 0 8px 8px 0;">
-            <p style="margin: 0 0 6px 0;"><strong>🚫 절대 기재 금지 항목:</strong> 출신 학교명(대학교·고등학교), 가족 성명 및 직장/직업, 출신 지역명</p>
-            <p style="margin: 0; color: #1e40af;"><strong>✅ 권장 대체 표현:</strong> "OO대 전자공학" → "전공 수업을 통해", "공무원이신 부모님" → "원칙을 중시하는 가정환경"</p>
-          </div>
-
-          <h3>3. 줄바꿈(개행) 및 특수문자 안전 여유(Margin) 확보</h3>
-          <p>
-            웹 브라우저는 줄바꿈을 <code>\n</code>(1Byte)으로 인식하지만, 기업 내부 윈도우 서버에 전송될 때 <code>\r\n</code>(2Byte)으로 자동 변환될 수 있습니다. 따옴표(“, ”)나 말줄임표(…) 같은 특수문자 역시 3Byte 이상을 차지할 수 있으므로, <strong>제한 용량 대비 15~20 Byte의 여유를 두고 작성</strong>하는 것이 가장 안전합니다.
-          </p>
-
-          <h3>4. 서류 통과율을 높이는 NCS STAR 서술 공식</h3>
-          <ul>
-            <li><strong>S (Situation, 상황):</strong> 조직의 성격과 직면했던 문제 상황을 객관적인 배경과 함께 기술</li>
-            <li><strong>T (Task, 목표):</strong> 달성해야 할 구체적인 목표치와 본인에게 부여된 핵심 역할 명시</li>
-            <li><strong>A (Action, 행동):</strong> 문제를 해결하기 위해 본인이 실행한 구체적인 노력과 협업 과정 증명</li>
-            <li><strong>R (Result, 성과):</strong> 수치로 입증되는 결과(KPI)와 입사 후 직무 적용 방안으로 귀결</li>
-          </ul>
-        </article>
-
-        <!-- 정적 노출형 FAQ (크롤링 봇 가독성 100% 확보) -->
-        <section class="card">
-          <h2 style="font-size: 1.15rem; font-weight: 900; margin-bottom: 14px; color: #0f172a;">💡 자주 묻는 질문 (FAQ) & 전산 규격 확인</h2>
-          
-          <div class="faq-static-list">
-            <div class="faq-static-item">
-              <div class="faq-static-q">Q1. 엔터(줄바꿈)는 왜 2바이트로 계산되나요?</div>
-              <div class="faq-static-a">
-                윈도우 운영체제와 기업 채용 데이터베이스는 줄바꿈을 캐리지 리턴(CR, 1B)과 라인 피드(LF, 1B)가 결합된 2Byte 개행으로 처리합니다. ByteCheck의 '줄바꿈 2Byte 계산' 옵션을 켜두시면 실제 접수 서버와 오차 없는 수치를 확인할 수 있습니다.
-              </div>
-            </div>
-
-            <div class="faq-static-item">
-              <div class="faq-static-q">Q2. 공백 포함 글자수와 제외 글자수 중 무엇을 맞춰야 하나요?</div>
-              <div class="faq-static-a">
-                공고에 별도 조건이 없다면 <strong>'공백 포함 글자수'</strong>가 표준입니다. 제한 글자수 대비 85%~95%를 충족하는 것이 성실도 면에서 가장 이상적인 평가를 받습니다.
-              </div>
-            </div>
-
-            <div class="faq-static-item">
-              <div class="faq-static-q">Q3. 작성 중인 글이 외부 서버로 유출될 위험은 없나요?</div>
-              <div class="faq-static-a">
-                ByteCheck는 일체의 회원가입을 받지 않으며 작성된 텍스트를 자체 서버로 전송하지 않습니다. 모든 데이터는 브라우저 내부(LocalStorage)에서만 실시간 처리 및 보관됩니다.
-              </div>
-            </div>
-
-            <div class="faq-static-item">
-              <div class="faq-static-q">Q4. 마감 시간 직전 주의해야 할 사항은 무엇인가요?</div>
-              <div class="faq-static-a">
-                마감 당일 2~3시간 전부터는 동시 접속자 폭증으로 전산 세션이 끊길 수 있습니다. ByteCheck의 [📋 복사] 기능으로 로컬 메모장에 최종본을 백업해 둔 후 최소 1시간 전 최종 제출을 완료하시는 것을 권장합니다.
-              </div>
-            </div>
-          </div>
-        </section>
-
       </div>
 
-      <!-- [우측 사이드바: 범용 표준 문항 템플릿 & 체크리스트 보강] -->
-      <div>
+      <!-- [우측 사이드바] -->
+      <div class="grid-right-col">
         
         <div class="sidebar-widget">
           <div class="widget-title">
@@ -941,15 +550,15 @@
           <ul class="checklist-box">
             <li>
               <strong>1. 회사명·직무명 오기재 확인</strong>
-              타 기업 지원서에 썼던 회사명이나 직무명이 본문에 남아있지 않은지 반드시 재확인하세요.
+              타 기업 지원서에 썼던 회사명이나 직무명이 본문에 남아있지 않은지 재확인하세요.
             </li>
             <li>
               <strong>2. 줄바꿈 포함 바이트 여유 확보</strong>
-              제출 버튼 클릭 시 줄바꿈이 2Byte로 환산되어 마지막 문장이 잘리지 않도록 20B 이상 여유를 두세요.
+              제출 시 줄바꿈이 2Byte로 환산되어 끝 문장이 잘리지 않도록 20B 이상 여유를 두세요.
             </li>
             <li>
               <strong>3. 특수기호 깨짐(물음표) 방지</strong>
-              한글 워드(HWP)에서 복사한 특수 글머리 기호(▪, •) 대신 기본 하이픈(-)이나 대괄호([])를 사용하세요.
+              한글 워드(HWP)에서 복사한 특수 글머리 기호 대신 기본 하이픈(-)이나 대괄호([])를 쓰세요.
             </li>
             <li>
               <strong>4. 두괄식 핵심 결론 배치</strong>
@@ -965,6 +574,404 @@
       </div>
 
     </div>
+
+    <!-- [하단 전체 너비(100%) 섹션 1: 표준 이력서·자소서 무료 양식 갤러리] -->
+    <section class="resume-center-wrap card" id="resumeGallerySection">
+      <div class="section-header-box">
+        <div>
+          <h2>📥 표준 이력서·자기소개서 무료 양식 갤러리</h2>
+          <p>중소·중견기업부터 공공기관까지 바로 제출 가능한 표준 서식 8종 무료 제공</p>
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="filter-pill active" onclick="filterTemplates('all', this)">전체보기</button>
+          <button type="button" class="filter-pill" onclick="filterTemplates('new', this)">신입/인턴</button>
+          <button type="button" class="filter-pill" onclick="filterTemplates('career', this)">경력직</button>
+          <button type="button" class="filter-pill" onclick="filterTemplates('blind', this)">공기업/블라인드</button>
+        </div>
+      </div>
+
+      <div class="template-grid" id="template-card-container">
+        <!-- Template 1 -->
+        <div class="tmpl-card" data-category="new">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge">신입 BEST</span>
+            <div class="doc-mini-sheet">
+              <div class="doc-line-hdr blue"></div>
+              <div class="doc-grid-mini">
+                <div class="doc-pic-box"></div>
+                <div class="doc-col-lines">
+                  <div class="doc-line-sub"></div>
+                  <div class="doc-line-sub"></div>
+                  <div class="doc-line-sub"></div>
+                </div>
+              </div>
+              <div class="doc-table-mini">
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">신입 표준 입사지원서</div>
+              <div class="tmpl-desc">사진 부착란, 기본 인적사항, 학력, 자격사항, 어학, 자소서 문항 정석 서식</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">신입</span>
+                <span class="tmpl-tag">인턴</span>
+                <span class="tmpl-tag">워드(.doc)</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('basic_new')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 2 -->
+        <div class="tmpl-card" data-category="career">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge" style="background:#0284c7;">경력 추천</span>
+            <div class="doc-mini-sheet">
+              <div class="doc-line-hdr"></div>
+              <div class="doc-table-mini" style="height: 50px;">
+                <div class="doc-tbl-row" style="background:#bfdbfe;"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+              <div class="doc-table-mini" style="height: 30px; margin-top:2px;">
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">경력직 상세 경력기술서</div>
+              <div class="tmpl-desc">프로젝트 성과, 담당 역할, 기여도, 보유 기술 스택을 표 형태로 강조하는 경력자 특화 양식</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">경력직</span>
+                <span class="tmpl-tag">이직</span>
+                <span class="tmpl-tag">성과중심</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('career_detail')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 3 -->
+        <div class="tmpl-card" data-category="blind">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge" style="background:#059669;">공기업 표준</span>
+            <div class="doc-mini-sheet">
+              <div class="doc-line-hdr green"></div>
+              <div style="font-size:7px; color:#94a3b8; margin: 3px 0 1px;">(사진/학벌/성별/나이 비공개)</div>
+              <div class="doc-table-mini" style="height: 55px;">
+                <div class="doc-tbl-row" style="background:#a7f3d0;"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">공기업 NCS 블라인드 표준형</div>
+              <div class="tmpl-desc">사진·학벌·성별란 전면 배제. 직무기술서 기반 교육사항, 직무자격, 직무경험 중심 법정 규격</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">공기업</span>
+                <span class="tmpl-tag">블라인드</span>
+                <span class="tmpl-tag">공공기관</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('public_blind')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 4 -->
+        <div class="tmpl-card" data-category="new">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge" style="background:#7c3aed;">스타트업/IT</span>
+            <div class="doc-mini-sheet">
+              <div style="background:#7c3aed; height:14px; border-radius:2px; margin-bottom:3px;"></div>
+              <div class="doc-col-lines">
+                <div class="doc-line-sub" style="width:80%;"></div>
+                <div class="doc-line-sub" style="width:60%;"></div>
+              </div>
+              <div class="doc-table-mini" style="height:35px; margin-top:4px;">
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">모던 심플 비즈니스형</div>
+              <div class="tmpl-desc">세련된 상단 컬러 바와 간결한 그리드 레이아웃. IT, 기획, 마케팅, 스타트업 서류에 최적화</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">모던</span>
+                <span class="tmpl-tag">IT·마케팅</span>
+                <span class="tmpl-tag">자유양식</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('modern_simple')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 5 -->
+        <div class="tmpl-card" data-category="career">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge">2단 레이아웃</span>
+            <div class="doc-mini-sheet" style="flex-direction:row; gap:3px;">
+              <div style="width:35%; background:#f1f5f9; height:100%; border-radius:2px; padding:2px; display:flex; flex-direction:column; gap:3px;">
+                <div class="doc-pic-box" style="height:25px;"></div>
+                <div class="doc-line-sub"></div>
+                <div class="doc-line-sub"></div>
+              </div>
+              <div style="width:65%; height:100%; display:flex; flex-direction:column; gap:3px;">
+                <div class="doc-line-hdr blue" style="width:90%;"></div>
+                <div class="doc-line-sub"></div>
+                <div class="doc-table-mini" style="height:40px;">
+                  <div class="doc-tbl-row"></div>
+                  <div class="doc-tbl-row"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">좌우 2단 분할 포트폴리오형</div>
+              <div class="tmpl-desc">좌측엔 인적사항 및 핵심 스킬 요약, 우측엔 상세 학력/경력/자소서를 배치한 가독성 중심 서식</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">2단분할</span>
+                <span class="tmpl-tag">디자인</span>
+                <span class="tmpl-tag">개발자</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('two_column')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 6 -->
+        <div class="tmpl-card" data-category="new">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge">행정/총무</span>
+            <div class="doc-mini-sheet">
+              <div class="doc-line-hdr" style="margin:0 auto 3px auto; text-align:center;"></div>
+              <div class="doc-table-mini" style="height:75px;">
+                <div class="doc-tbl-row" style="background:#e2e8f0;"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">사무·행정 표준 표(Table) 서식</div>
+              <div class="tmpl-desc">전통적이고 정돈된 바둑판형 테이블. 중소·중견기업 입사지원에 가장 무난하게 통용되는 표준 서식</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">사무직</span>
+                <span class="tmpl-tag">기본표형</span>
+                <span class="tmpl-tag">한글호환</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('classic_table')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 7 -->
+        <div class="tmpl-card" data-category="career">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge" style="background:#475569;">외국계/글로벌</span>
+            <div class="doc-mini-sheet">
+              <div class="doc-line-hdr" style="width:40%; height:10px; margin-bottom:3px;"></div>
+              <div class="doc-line-sub" style="width:90%;"></div>
+              <div style="height:1px; background:#cbd5e1; margin:3px 0;"></div>
+              <div class="doc-col-lines">
+                <div class="doc-line-sub" style="width:70%; font-weight:bold;"></div>
+                <div class="doc-line-sub" style="width:100%;"></div>
+                <div class="doc-line-sub" style="width:85%;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">영문 이력서 (English Resume)</div>
+              <div class="tmpl-desc">Education, Experience, Skills, Awards 순서의 글로벌 스탠다드 레주메 1페이지 서식</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">외국계</span>
+                <span class="tmpl-tag">영문CV</span>
+                <span class="tmpl-tag">글로벌</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('english_resume')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+        <!-- Template 8 -->
+        <div class="tmpl-card" data-category="blind">
+          <div class="tmpl-preview-box">
+            <span class="tmpl-badge" style="background:#059669;">직무수행계획서</span>
+            <div class="doc-mini-sheet">
+              <div class="doc-line-hdr green" style="width:70%; margin:0 auto 4px auto;"></div>
+              <div class="doc-table-mini" style="height:30px;">
+                <div class="doc-tbl-row"></div>
+                <div class="doc-tbl-row"></div>
+              </div>
+              <div class="doc-col-lines" style="margin-top:4px;">
+                <div class="doc-line-sub"></div>
+                <div class="doc-line-sub"></div>
+                <div class="doc-line-sub"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tmpl-info-box">
+            <div>
+              <div class="tmpl-title">공기업 직무수행계획서 표준형</div>
+              <div class="tmpl-desc">직무 이해도, 정책 목표, 추진 전략, 세부 추진 계획, 기대효과가 체계적으로 수납된 전문 서식</div>
+              <div class="tmpl-tags">
+                <span class="tmpl-tag">공기업</span>
+                <span class="tmpl-tag">직무수행</span>
+                <span class="tmpl-tag">경력직</span>
+              </div>
+            </div>
+            <button type="button" class="tmpl-down-btn" onclick="downloadTemplate('job_plan')">
+              📥 무료 다운로드
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- [하단 전체 너비(100%) 섹션 2: 심층 기술 및 합격 가이드라인 아티클] -->
+    <article class="seo-article">
+      <h2>자기소개서 바이트(Byte) 규격 분석 및 표준 서류 작성 가이드</h2>
+      <p>
+        입사지원서 접수 시 발생하는 글자수 오류의 대부분은 채용 사이트 및 기업 자체 전산망의 <strong>문자 인코딩(Encoding) 규격 차이</strong>에서 발생합니다. 지원 기업의 시스템이 한글을 2바이트(EUC-KR)로 처리하는지, 3바이트(UTF-8)로 처리하는지 사전에 확인하지 않으면 접수 마감 직전 문장 잘림이나 제출 오류가 발생할 수 있습니다.
+      </p>
+
+      <div style="overflow-x: auto; margin: 18px 0;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; border: 1.5px solid var(--border);">
+          <thead>
+            <tr style="background: #f1f5f9; border-bottom: 2px solid var(--border);">
+              <th style="padding: 11px 14px; color: #0f172a;">구분</th>
+              <th style="padding: 11px 14px; color: #0f172a;">기업 자체 전산망 (EUC-KR)</th>
+              <th style="padding: 11px 14px; color: #0f172a;">채용 포털 / 공공기관 (UTF-8)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 11px 14px; font-weight: bold; background: #fafafa;">적용 대상</td>
+              <td style="padding: 11px 14px;">대기업·중견기업 자체 채용 홈페이지</td>
+              <td style="padding: 11px 14px;">사람인·잡코리아, 공공기관 표준 채용망</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 11px 14px; font-weight: bold; background: #fafafa;">한글 1글자</td>
+              <td style="padding: 11px 14px; color: var(--primary); font-weight: 700;">2 Byte</td>
+              <td style="padding: 11px 14px; color: var(--primary); font-weight: 700;">3 Byte</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 11px 14px; font-weight: bold; background: #fafafa;">영문 / 숫자 / 공백</td>
+              <td style="padding: 11px 14px;">1 Byte</td>
+              <td style="padding: 11px 14px;">1 Byte</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 11px 14px; font-weight: bold; background: #fafafa;">줄바꿈 (Enter)</td>
+              <td style="padding: 11px 14px;">2 Byte (CR+LF)</td>
+              <td style="padding: 11px 14px;">1~2 Byte (시스템별 상이)</td>
+            </tr>
+            <tr>
+              <td style="padding: 11px 14px; font-weight: bold; background: #fafafa;">1,000자 기준 용량</td>
+              <td style="padding: 11px 14px; font-weight: 700;">약 2,000 Byte</td>
+              <td style="padding: 11px 14px; font-weight: 700;">약 3,000 Byte</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>1. 중소·중견기업 및 일반 채용 포털 자소서 작성 핵심 전략</h3>
+      <p>
+        중소·중견기업 및 자유양식 채용에서는 특정 기업 고유의 난해한 질문보다 <strong>성장과정, 성격의 장단점, 지원동기, 입사 후 포부</strong>의 4대 표준 문항이 압도적으로 많이 활용됩니다. 인사담당자가 하루에 수십 통의 서류를 검토하므로, 추상적인 미사여구보다 직무 적합성을 한눈에 보여주는 구성이 유리합니다.
+      </p>
+      <ul>
+        <li><strong>두괄식 소제목 배치:</strong> 각 문항 최상단에 핵심 역량과 수치가 담긴 1줄 소제목을 배치하면 서류 검토 시간을 단축하고 가독성을 높일 수 있습니다.</li>
+        <li><strong>적정 분량 비율 유지:</strong> 문항당 500자~1,000자 제한일 때 최대 허용치의 85%~95% 수준을 채우는 것이 성실도와 내용 충실도 면에서 가장 이상적입니다.</li>
+        <li><strong>경력직·실무형 인재 어필:</strong> 신입이라도 인턴, 현장실습, 프로젝트, 아르바이트 경험을 단순 나열하지 말고 담당 역할과 개선 결과를 수치로 연결하십시오.</li>
+      </ul>
+
+      <h3>2. 고용노동부 기준 블라인드 채용 감점 방지 수칙</h3>
+      <p>
+        공공기관 및 블라인드 전형을 도입한 일반 기업에서는 지원자의 편견 요소를 유추할 수 있는 키워드가 포함될 경우 전산 필터링 또는 평가 감점 대상이 됩니다.
+      </p>
+      <div style="background: #f8fafc; border-left: 4px solid var(--primary); padding: 12px 16px; margin-bottom: 16px; border-radius: 0 8px 8px 0;">
+        <p style="margin: 0 0 6px 0;"><strong>🚫 절대 기재 금지 항목:</strong> 출신 학교명(대학교·고등학교), 가족 성명 및 직장/직업, 출신 지역명</p>
+        <p style="margin: 0; color: #1e40af;"><strong>✅ 권장 대체 표현:</strong> "OO대 전자공학" → "전공 수업을 통해", "공무원이신 부모님" → "원칙을 중시하는 가정환경"</p>
+      </div>
+
+      <h3>3. 줄바꿈(개행) 및 특수문자 안전 여유(Margin) 확보</h3>
+      <p>
+        웹 브라우저는 줄바꿈을 <code>\n</code>(1Byte)으로 인식하지만, 기업 내부 윈도우 서버에 전송될 때 <code>\r\n</code>(2Byte)으로 자동 변환될 수 있습니다. 따옴표(“, ”)나 말줄임표(…) 같은 특수문자 역시 3Byte 이상을 차지할 수 있으므로, <strong>제한 용량 대비 15~20 Byte의 여유를 두고 작성</strong>하는 것이 가장 안전합니다.
+      </p>
+
+      <h3>4. 서류 통과율을 높이는 NCS STAR 서술 공식</h3>
+      <ul>
+        <li><strong>S (Situation, 상황):</strong> 조직의 성격과 직면했던 문제 상황을 객관적인 배경과 함께 기술</li>
+        <li><strong>T (Task, 목표):</strong> 달성해야 할 구체적인 목표치와 본인에게 부여된 핵심 역할 명시</li>
+        <li><strong>A (Action, 행동):</strong> 문제를 해결하기 위해 본인이 실행한 구체적인 노력과 협업 과정 증명</li>
+        <li><strong>R (Result, 성과):</strong> 수치로 입증되는 결과(KPI)와 입사 후 직무 적용 방안으로 귀결</li>
+      </ul>
+    </article>
+
+    <!-- [하단 전체 너비(100%) 섹션 3: 정적 노출형 FAQ 2x2 그리드] -->
+    <section class="card faq-section-wrap" style="margin-bottom: 0;">
+      <h2 style="font-size: 1.2rem; font-weight: 900; margin-bottom: 16px; color: #0f172a;">💡 자주 묻는 질문 (FAQ) & 전산 규격 확인</h2>
+      
+      <div class="faq-grid-2col">
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q1. 엔터(줄바꿈)는 왜 2바이트로 계산되나요?</div>
+          <div class="faq-static-a">
+            윈도우 운영체제와 기업 채용 데이터베이스는 줄바꿈을 캐리지 리턴(CR, 1B)과 라인 피드(LF, 1B)가 결합된 2Byte 개행으로 처리합니다. ByteCheck의 '줄바꿈 2Byte 계산' 옵션을 켜두시면 실제 접수 서버와 오차 없는 수치를 확인할 수 있습니다.
+          </div>
+        </div>
+
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q2. 공백 포함 글자수와 제외 글자수 중 무엇을 맞춰야 하나요?</div>
+          <div class="faq-static-a">
+            공고에 별도 조건이 없다면 <strong>'공백 포함 글자수'</strong>가 표준입니다. 제한 글자수 대비 85%~95%를 충족하는 것이 성실도 면에서 가장 이상적인 평가를 받습니다.
+          </div>
+        </div>
+
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q3. 작성 중인 글이 외부 서버로 유출될 위험은 없나요?</div>
+          <div class="faq-static-a">
+            ByteCheck는 일체의 회원가입을 받지 않으며 작성된 텍스트를 자체 서버로 전송하지 않습니다. 모든 데이터는 브라우저 내부(LocalStorage)에서만 실시간 처리 및 보관됩니다.
+          </div>
+        </div>
+
+        <div class="faq-static-item">
+          <div class="faq-static-q">Q4. 마감 시간 직전 주의해야 할 사항은 무엇인가요?</div>
+          <div class="faq-static-a">
+            마감 당일 2~3시간 전부터는 동시 접속자 폭증으로 전산 세션이 끊길 수 있습니다. ByteCheck의 [📋 복사] 기능으로 로컬 메모장에 최종본을 백업해 둔 후 최소 1시간 전 최종 제출을 완료하시는 것을 권장합니다.
+          </div>
+        </div>
+      </div>
+    </section>
 
   </div>
 
