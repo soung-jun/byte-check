@@ -1,18 +1,6 @@
 [
   {
     "company": "한전KPS(주)",
-    "title": "한전KPS(주)하동사업처 단기노무원 모집(경상 기계 1차_27년도)",
-    "location": "경상",
-    "hireType": "정규직/계약직",
-    "recruitCount": "공고문 참조",
-    "education": "채용예정일 즉시 근무 가능한 자",
-    "stepInfo": "1. 모집인원 : 기계정비(TBN계통) 8명 2. 전형단계 : 서류전형->신체검사(적부판정)->합격자 발표(개인별 통보) 3. 접수기간 : 2026.12.16.~2026.12.18. [15:00제출한] 4. 접수방법 : 이메일 , 팩스 - 이메일 : DNDUD0101@KPS.CO.KR - 팩스 : 055-880-7536 5. 문의처 - 055-880-7528(기계부)",
-    "endDate": "2026-12-18",
-    "applyUrl": "https://www.kps.co.kr",
-    "url": "https://www.kps.co.kr"
-  },
-  {
-    "company": "한전KPS(주)",
     "title": "한전KPS(주)원자력정비기술센터 단기노무원(안전관리자,플랜트특수용접공)추가 모집(고리근무)",
     "location": "전국",
     "hireType": "정규직/계약직",
@@ -802,18 +790,6 @@
     "endDate": "2026-12-28",
     "applyUrl": "https://www.komsco.com/kor/88/recruitment/211?pageIndex=1&searchCondition=&searchKeyword=",
     "url": "https://www.komsco.com/kor/88/recruitment/211?pageIndex=1&searchCondition=&searchKeyword="
-  },
-  {
-    "company": "부산대학교치과병원",
-    "title": "부산대학교치과병원 계약직(간호직) 직원 모집 공고",
-    "location": "부산",
-    "hireType": "정규직/계약직",
-    "recruitCount": "공고문 참조",
-    "education": "간호사 면허 소지자",
-    "stepInfo": "1차 서류전형: 선발예정인원의 5배수 범위 내 2차 면접전형: 선발예정인원의 1배수 3차 최종합격: 제출서류 적격 확인",
-    "endDate": "2026-12-28",
-    "applyUrl": "https://www.pnudh.co.kr/pnudh/board/view.do?cmnx=29&idx=542",
-    "url": "https://www.pnudh.co.kr/pnudh/board/view.do?cmnx=29&idx=542"
   },
   {
     "company": "기초과학연구원",
@@ -1921,6 +1897,18 @@
     "endDate": "2027-01-03",
     "applyUrl": "https://ibs.recruiter.co.kr/career/job",
     "url": "https://ibs.recruiter.co.kr/career/job"
+  },
+  {
+    "company": "한국환경연구원",
+    "title": "[한국환경연구원] 2026년 제20차 인턴직 채용공고",
+    "location": "전국",
+    "hireType": "정규직/계약직",
+    "recruitCount": "공고문 참조",
+    "education": "1) 국가공무원법 제33조에 의한 결격사유가 없는 자 2) 청년고용촉진 특별법 시행령에 따른 청년(만 15세 이상 만 34세 이하) 채용 ※ 제대군인의 경우, 의무복무기간에 따라 청년연령을 연장(제대군인법 시행령 제19조 참조) 3) 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자 4) 취업자 및 취업이 결정된 자는 원칙적으로 제외 5) 전일근무(09:00-18:00)가 가능한 자",
+    "stepInfo": "1) 1차 심사 : 서류전형 2) 2차 심사 : 면접전형(서류전형 합격자에 한함, 일정 및 장소는 개별 통보) 3) 최종합격자 발표",
+    "endDate": "2027-01-04",
+    "applyUrl": "https://kei.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275825",
+    "url": "https://kei.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275825"
   },
   {
     "company": "한국보훈복지의료공단",
